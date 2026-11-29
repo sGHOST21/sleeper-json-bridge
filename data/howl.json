@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T18:57:29.447Z",
+  "fetched_at": "2026-11-29T00:39:28.680Z",
   "current_week": 12,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -3415,7 +3415,7 @@
       "full_name": "Stefon Diggs",
       "position": "WR",
       "team": "WAS",
-      "age": 32,
+      "age": 33,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -4010,8 +4010,8 @@
       "position": "WR",
       "team": "NE",
       "age": 29,
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "WR"
       ],
