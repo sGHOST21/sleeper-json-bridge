@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T08:47:39.992Z",
+  "fetched_at": "2026-11-29T17:51:23.936Z",
   "current_week": 12,
   "league": {
     "name": "Brass City League",
@@ -69,10 +69,10 @@
     "avatar": "71eb884a69970234d6aab2bcc692e78f",
     "company_id": null,
     "league_id": "1387554218847502336",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "shard": 134,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -130,18 +130,23 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1432241486648332292",
+    "last_message_id": "1432802687241420800",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1795835489478,
+    "last_message_time": 1795969290126,
     "last_pinned_message_id": null,
     "draft_id": "1387554218864291840",
     "last_read_id": null,
     "previous_league_id": "1222634893318561792",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -168,11 +173,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "users": [
@@ -726,12 +726,12 @@
       "starters": [
         "6770",
         "5967",
-        "8132",
+        "10219",
         "13279",
         "5947",
-        "11604",
-        "13296",
         "12506",
+        "13296",
+        "8132",
         "12185",
         "8343",
         "8329",
@@ -1012,11 +1012,11 @@
         "5001",
         "5012",
         "5045",
+        "5840",
         "5876",
         "5892",
         "5991",
         "5995",
-        "6485",
         "6801",
         "6813",
         "8134",
@@ -1056,7 +1056,7 @@
         "12499",
         "1945",
         "5991",
-        "6485",
+        "5840",
         "8339",
         "5876"
       ],
@@ -1291,8 +1291,8 @@
         "8228",
         "4199",
         "11533",
-        "11667",
         "13363",
+        "7841",
         "4081",
         "6949"
       ],
@@ -1846,12 +1846,12 @@
       "starters": [
         "6770",
         "5967",
-        "8132",
+        "10219",
         "13279",
         "5947",
-        "11604",
-        "13296",
         "12506",
+        "13296",
+        "8132",
         "12185",
         "8343",
         "8329",
@@ -2206,11 +2206,11 @@
         "5001",
         "5012",
         "5045",
+        "5840",
         "5876",
         "5892",
         "5991",
         "5995",
-        "6485",
         "6801",
         "6813",
         "8134",
@@ -2233,7 +2233,7 @@
         "12499",
         "1945",
         "5991",
-        "6485",
+        "5840",
         "8339",
         "5876"
       ],
@@ -2260,11 +2260,11 @@
         "5001": 0,
         "5012": 0,
         "5045": 0.9,
+        "5840": 0,
         "5876": 0,
         "5892": 0,
         "5991": 0,
         "5995": 0,
-        "6485": 0,
         "6801": 0,
         "6813": 0,
         "8134": 4.8,
@@ -2518,8 +2518,8 @@
         "8228",
         "4199",
         "11533",
-        "11667",
         "13363",
+        "7841",
         "4081",
         "6949"
       ],
@@ -3960,6 +3960,52 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1795969290099,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "553779274944823296",
+      "transaction_id": "1432802687123984384",
+      "adds": {
+        "5840": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "drops": null,
+      "roster_ids": [
+        8
+      ],
+      "status_updated": 1795969290099,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1795969274074,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "553779274944823296",
+      "transaction_id": "1432802619910291456",
+      "adds": null,
+      "consenter_ids": [
+        8
+      ],
+      "drops": {
+        "6485": 8
+      },
+      "roster_ids": [
+        8
+      ],
+      "status_updated": 1795969274074,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1795835489444,
       "settings": null,
       "leg": 12,
@@ -3969,12 +4015,12 @@
       "adds": {
         "7527": 2
       },
-      "drops": {
-        "4943": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "4943": 2
+      },
       "roster_ids": [
         2
       ],
@@ -3994,12 +4040,12 @@
       "adds": {
         "4943": 2
       },
-      "drops": {
-        "8122": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "8122": 2
+      },
       "roster_ids": [
         2
       ],
@@ -4019,12 +4065,12 @@
       "adds": {
         "8343": 4
       },
-      "drops": {
-        "11760": 4
-      },
       "consenter_ids": [
         4
       ],
+      "drops": {
+        "11760": 4
+      },
       "roster_ids": [
         4
       ],
@@ -4049,12 +4095,12 @@
       "adds": {
         "7841": 11
       },
-      "drops": {
-        "6815": 11
-      },
       "consenter_ids": [
         11
       ],
+      "drops": {
+        "6815": 11
+      },
       "roster_ids": [
         11
       ],
@@ -4158,7 +4204,7 @@
       "team": "CIN",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -7223,7 +7269,7 @@
       "team": "BAL",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -9584,7 +9630,7 @@
       "team": "MIN",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "LB"
       ],
@@ -9804,7 +9850,7 @@
       "team": "CIN",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],

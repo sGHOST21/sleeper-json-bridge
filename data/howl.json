@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T08:47:40.705Z",
+  "fetched_at": "2026-11-29T17:51:24.884Z",
   "current_week": 12,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -704,7 +704,7 @@
         "13345",
         "11584",
         "7564",
-        "9487",
+        "12514",
         "8131",
         "9224",
         "13337",
@@ -1248,7 +1248,7 @@
         "13345",
         "11584",
         "7564",
-        "9487",
+        "12514",
         "8131",
         "9224",
         "13337",
@@ -4275,7 +4275,7 @@
       "team": "CIN",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
