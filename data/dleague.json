@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T08:36:08.770Z",
+  "fetched_at": "2026-11-30T22:35:38.293Z",
   "current_week": 12,
   "league": {
     "name": "The D-League",
@@ -10045,7 +10045,7 @@
       "team": "CLE",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "QB"
       ],
@@ -11122,7 +11122,7 @@
       "player_id": "5870",
       "full_name": "Daniel Jones",
       "position": "QB",
-      "team": null,
+      "team": "ATL",
       "age": 29,
       "status": "Active",
       "injury_status": null,
