@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T11:51:20.538Z",
+  "fetched_at": "2026-12-02T10:53:40.876Z",
   "current_week": 13,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -10,7 +10,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 11,
+      "last_report": 12,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -56,7 +56,7 @@
       "trade_review_days": 2,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 12,
+      "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 6
@@ -64,6 +64,11 @@
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
     "company_id": null,
     "league_id": "1400845991007019008",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "last_message_id": "1433543574690988032",
+    "shard": 949,
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -109,23 +114,17 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 949,
-    "sport": "nfl",
-    "last_message_id": "1431230502089527297",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1795594451976,
+    "last_message_time": 1796145931460,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "draft_id": "1400845992303022080",
     "previous_league_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -149,6 +148,7 @@
     ],
     "bracket_id": null,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -700,14 +700,14 @@
         "wins": 7
       },
       "starters": [
-        "11565",
+        "11559",
         "13345",
         "11584",
         "7564",
         "12514",
         "8131",
         "9224",
-        "13337",
+        "4199",
         "6083",
         "CIN"
       ],
@@ -1244,14 +1244,14 @@
       "custom_points": null,
       "matchup_id": 3,
       "starters": [
-        "11565",
+        "11559",
         "13345",
         "11584",
         "7564",
         "12514",
         "8131",
         "9224",
-        "13337",
+        "4199",
         "6083",
         "CIN"
       ],
@@ -2018,7 +2018,7 @@
       "team": "SEA",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -2612,7 +2612,7 @@
       "team": "JAX",
       "age": 23,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2634,7 +2634,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -2852,7 +2852,7 @@
       "full_name": "Ashton Jeanty",
       "position": "RB",
       "team": "LV",
-      "age": 22,
+      "age": 23,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -2897,8 +2897,8 @@
       "position": "QB",
       "team": "NO",
       "age": 27,
-      "status": "Active",
-      "injury_status": "Questionable",
+      "status": "Inactive",
+      "injury_status": "Out",
       "fantasy_positions": [
         "QB"
       ],
@@ -3030,7 +3030,7 @@
       "team": "WAS",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "WR"
       ],
@@ -3096,7 +3096,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3512,7 +3512,7 @@
       "full_name": "Aaron Jones Sr.",
       "position": "RB",
       "team": "MIN",
-      "age": 31,
+      "age": 32,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -3800,7 +3800,7 @@
       "team": "GB",
       "age": 28,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3821,8 +3821,8 @@
       "position": "QB",
       "team": "SEA",
       "age": 30,
-      "status": "Active",
-      "injury_status": null,
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "QB"
       ],
@@ -4086,7 +4086,7 @@
       "team": "CIN",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4130,7 +4130,7 @@
       "team": "DEN",
       "age": 27,
       "status": "Active",
-      "injury_status": "Sus",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4504,7 +4504,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4812,7 +4812,7 @@
       "team": "KC",
       "age": 26,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4856,7 +4856,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4878,7 +4878,7 @@
       "team": "SF",
       "age": 26,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -5010,7 +5010,7 @@
       "team": "JAX",
       "age": 25,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -5054,7 +5054,7 @@
       "team": "JAX",
       "age": 24,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -5186,7 +5186,7 @@
       "team": "SEA",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -5230,7 +5230,7 @@
       "team": "MIN",
       "age": 24,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
