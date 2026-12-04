@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T13:25:38.401Z",
+  "fetched_at": "2026-12-04T08:37:42.222Z",
   "current_week": 13,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -764,14 +764,14 @@
         "wins": 10
       },
       "starters": [
-        "3294",
-        "7588",
-        "6790",
+        "11566",
+        "8151",
+        "9509",
         "12519",
         "6786",
         "12506",
         "9488",
-        "11566",
+        "3294",
         "12185",
         "JAX"
       ],
@@ -980,7 +980,7 @@
       ],
       "players_points": {
         "96": 0,
-        "421": 0,
+        "421": 10.24,
         "4035": 0,
         "4881": 0,
         "6650": 0,
@@ -997,11 +997,11 @@
         "12512": 0,
         "13298": 0,
         "DEN": 0,
-        "KC": 0
+        "KC": 7
       }
     },
     {
-      "points": 0,
+      "points": 13,
       "players": [
         "10236",
         "11557",
@@ -1041,7 +1041,7 @@
       ],
       "starters_points": [
         0,
-        0,
+        13,
         0,
         0,
         0,
@@ -1064,8 +1064,8 @@
         "10236": 0,
         "11557": 0,
         "11560": 0,
-        "11586": 0,
-        "11624": 0,
+        "11586": 13,
+        "11624": 8.5,
         "11632": 0,
         "11637": 0,
         "12489": 0,
@@ -1075,7 +1075,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 6.4,
       "players": [
         "10222",
         "11604",
@@ -1117,7 +1117,7 @@
         0,
         0,
         0,
-        0,
+        6.4,
         0,
         0,
         0,
@@ -1125,7 +1125,7 @@
       ],
       "players_points": {
         "1373": 0,
-        "1466": 0,
+        "1466": 6.4,
         "2133": 0,
         "2449": 0,
         "3451": 0,
@@ -1145,7 +1145,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 24.4,
       "players": [
         "10229",
         "10859",
@@ -1186,18 +1186,18 @@
         0,
         0,
         0,
+        9.2,
         0,
         0,
         0,
-        0,
-        0,
+        15.2,
         0,
         0
       ],
       "players_points": {
         "3198": 0,
         "4039": 0,
-        "4046": 0,
+        "4046": 15.2,
         "4984": 0,
         "5001": 0,
         "6804": 0,
@@ -1206,7 +1206,7 @@
         "9480": 0,
         "9484": 0,
         "9758": 0,
-        "10229": 0,
+        "10229": 9.2,
         "10859": 0,
         "11435": 0,
         "11533": 0,
@@ -1217,7 +1217,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 2.5,
       "players": [
         "11559",
         "11565",
@@ -1263,7 +1263,7 @@
         0,
         0,
         0,
-        0,
+        2.5,
         0,
         0
       ],
@@ -1272,7 +1272,7 @@
         "6083": 0,
         "7564": 0,
         "8131": 0,
-        "8150": 0,
+        "8150": 2.5,
         "9224": 0,
         "9228": 0,
         "9487": 0,
@@ -1284,14 +1284,14 @@
         "11834": 0,
         "12514": 0,
         "12534": 0,
-        "13337": 0,
+        "13337": 6,
         "13345": 0,
         "CIN": 0,
         "SF": 0
       }
     },
     {
-      "points": 0,
+      "points": 19,
       "players": [
         "11566",
         "12185",
@@ -1318,20 +1318,20 @@
       "custom_points": null,
       "matchup_id": 1,
       "starters": [
-        "3294",
-        "7588",
-        "6790",
+        "11566",
+        "8151",
+        "9509",
         "12519",
         "6786",
         "12506",
         "9488",
-        "11566",
+        "3294",
         "12185",
         "JAX"
       ],
       "starters_points": [
         0,
-        0,
+        19,
         0,
         0,
         0,
@@ -1351,16 +1351,16 @@
         "7588": 0,
         "8142": 0,
         "8148": 0,
-        "8151": 0,
+        "8151": 19,
         "8155": 0,
         "9488": 0,
-        "9500": 0,
+        "9500": 16.6,
         "9509": 0,
         "11566": 0,
         "12185": 0,
         "12506": 0,
         "12519": 0,
-        "12718": 0,
+        "12718": 6.3,
         "JAX": 0
       }
     }
@@ -2706,7 +2706,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -2969,7 +2969,7 @@
       "position": "QB",
       "team": "NO",
       "age": 27,
-      "status": "Inactive",
+      "status": "Active",
       "injury_status": "Out",
       "fantasy_positions": [
         "QB"
@@ -3542,7 +3542,7 @@
       "team": "SEA",
       "age": 33,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3608,7 +3608,7 @@
       "team": "LAR",
       "age": 38,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -3850,7 +3850,7 @@
       "team": "PIT",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4070,7 +4070,7 @@
       "team": "CIN",
       "age": 29,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -4199,7 +4199,7 @@
       "player_id": "6806",
       "full_name": "J.K. Dobbins",
       "position": "RB",
-      "team": "DEN",
+      "team": null,
       "age": 27,
       "status": "Active",
       "injury_status": null,
@@ -4752,7 +4752,7 @@
       "team": "BUF",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
