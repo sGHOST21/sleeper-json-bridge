@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T08:37:41.378Z",
+  "fetched_at": "2026-12-04T17:58:31.082Z",
   "current_week": 13,
   "league": {
     "name": "Brass City League",
@@ -6842,7 +6842,7 @@
       "team": "TEN",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
@@ -11079,7 +11079,7 @@
       "team": "ARI",
       "age": 25,
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
