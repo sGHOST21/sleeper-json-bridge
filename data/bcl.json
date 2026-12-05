@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T09:04:32.338Z",
+  "fetched_at": "2026-12-05T17:59:03.817Z",
   "current_week": 13,
   "league": {
     "name": "Brass City League",
@@ -128,19 +128,19 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
     "shard": 134,
-    "last_message_id": "1434688892723814400",
-    "draft_id": "1387554218864291840",
+    "sport": "nfl",
+    "last_message_id": "1434951513083490304",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796418996558,
+    "last_message_time": 1796481610130,
     "last_pinned_message_id": null,
     "last_read_id": null,
+    "draft_id": "1387554218864291840",
     "previous_league_id": "1222634893318561792",
     "bracket_id": null,
     "bracket_overrides_id": null,
@@ -1245,12 +1245,12 @@
         "13269",
         "13275",
         "13363",
-        "3321",
         "4037",
         "4081",
         "4137",
         "4199",
         "4983",
+        "5871",
         "6949",
         "7588",
         "7841",
@@ -1290,7 +1290,7 @@
         "8228",
         "4199",
         "11533",
-        "13363",
+        "5871",
         "11667",
         "4081",
         "6949"
@@ -2482,12 +2482,12 @@
         "13269",
         "13275",
         "13363",
-        "3321",
         "4037",
         "4081",
         "4137",
         "4199",
         "4983",
+        "5871",
         "6949",
         "7588",
         "7841",
@@ -2510,7 +2510,7 @@
         "8228",
         "4199",
         "11533",
-        "13363",
+        "5871",
         "11667",
         "4081",
         "6949"
@@ -2531,12 +2531,12 @@
         0
       ],
       "players_points": {
-        "3321": 0,
         "4037": 0,
         "4081": 0,
         "4137": 0,
         "4199": 0,
         "4983": 0,
+        "5871": 0,
         "6949": 0,
         "7588": 0,
         "7841": 0,
@@ -4189,6 +4189,31 @@
         11
       ],
       "status_updated": 1795763470757,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796481610105,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "471428050836254720",
+      "transaction_id": "1434951512978657280",
+      "adds": {
+        "5871": 11
+      },
+      "drops": {
+        "3321": 11
+      },
+      "consenter_ids": [
+        11
+      ],
+      "roster_ids": [
+        11
+      ],
+      "status_updated": 1796481610105,
       "waiver_budget": []
     },
     {
@@ -9594,6 +9619,28 @@
       "rotowire_id": 13491,
       "sportradar_id": "0042266b-cb28-4012-bfd2-06650badad97",
       "fantasy_data_id": 20841
+    },
+    "5871": {
+      "player_id": "5871",
+      "full_name": "Zach Allen",
+      "position": "DE",
+      "team": "DEN",
+      "age": 29,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "DL"
+      ],
+      "height": "77",
+      "weight": "285",
+      "years_exp": 7,
+      "college": "Boston College",
+      "birth_date": "1997-08-20",
+      "espn_id": 3915282,
+      "yahoo_id": 31897,
+      "rotowire_id": 13742,
+      "sportradar_id": "f68685e7-9904-47bc-b39a-e1c813435385",
+      "fantasy_data_id": 20738
     },
     "5872": {
       "player_id": "5872",
