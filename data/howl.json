@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T00:04:58.121Z",
+  "fetched_at": "2026-12-06T07:33:00.024Z",
   "current_week": 13,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -62,10 +62,9 @@
       "daily_waivers_last_ran": 6
     },
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
-    "company_id": null,
     "league_id": "1400845991007019008",
-    "last_message_id": "1435053659997114368",
-    "sport": "nfl",
+    "company_id": null,
+    "last_message_id": "1435202336841547776",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -113,18 +112,24 @@
     },
     "season": "2026",
     "season_type": "regular",
+    "sport": "nfl",
     "shard": 949,
+    "draft_id": "1400845992303022080",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796505963852,
+    "last_message_time": 1796541411174,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1400845992303022080",
     "previous_league_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -146,11 +151,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "users": [
@@ -663,10 +663,10 @@
         "11559",
         "11565",
         "11584",
+        "11646",
         "11834",
         "12514",
         "12534",
-        "13337",
         "13345",
         "4199",
         "6083",
@@ -705,7 +705,7 @@
         "8131",
         "9224",
         "8150",
-        "6083",
+        "0",
         "CIN"
       ],
       "taxi": null
@@ -1219,6 +1219,7 @@
         "11559",
         "11565",
         "11584",
+        "11646",
         "11834",
         "12514",
         "12534",
@@ -1249,7 +1250,7 @@
         "8131",
         "9224",
         "8150",
-        "6083",
+        "0",
         "CIN"
       ],
       "starters_points": [
@@ -1278,6 +1279,7 @@
         "11559": 0,
         "11565": 0,
         "11584": 0,
+        "11646": 0,
         "11834": 0,
         "12514": 0,
         "12534": 0,
@@ -1878,6 +1880,31 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1796541411154,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "1401317827809398784",
+      "transaction_id": "1435202336757657600",
+      "adds": {
+        "11646": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "drops": {
+        "13337": 7
+      },
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1796541411154,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1796505963830,
       "settings": null,
       "leg": 13,
@@ -1885,12 +1912,12 @@
       "creator": "1401317827809398784",
       "transaction_id": "1435053659904819200",
       "adds": null,
-      "drops": {
-        "9493": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "9493": 7
+      },
       "roster_ids": [
         7
       ],
@@ -1910,12 +1937,12 @@
       "adds": {
         "11557": 4
       },
-      "drops": {
-        "12481": 4
-      },
       "consenter_ids": [
         4
       ],
+      "drops": {
+        "12481": 4
+      },
       "roster_ids": [
         4
       ],
@@ -1935,12 +1962,12 @@
       "adds": {
         "4943": 4
       },
-      "drops": {
-        "5854": 4
-      },
       "consenter_ids": [
         4
       ],
+      "drops": {
+        "5854": 4
+      },
       "roster_ids": [
         4
       ],
@@ -3186,7 +3213,7 @@
       "full_name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "age": 22,
+      "age": 23,
       "status": "Active",
       "injury_status": "Questionable",
       "fantasy_positions": [
@@ -4970,7 +4997,7 @@
       "team": "SF",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],

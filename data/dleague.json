@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T00:04:56.176Z",
+  "fetched_at": "2026-12-06T07:32:58.696Z",
   "current_week": 13,
   "league": {
     "name": "The D-League",
@@ -67,6 +67,10 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
+    "shard": 169,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -124,27 +128,18 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 169,
-    "sport": "nfl",
-    "last_message_id": "1435083111493808128",
+    "last_message_id": "1435094335656849408",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796512985636,
+    "last_message_time": 1796515661686,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1398261761102098432",
+    "last_read_id": null,
     "previous_league_id": "1222634114906075136",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -170,6 +165,11 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
   "users": [
@@ -1308,12 +1308,9 @@
         "8183",
         "8343",
         "9229",
-        "9479",
         "9997"
       ],
-      "reserve": [
-        "11618"
-      ],
+      "reserve": null,
       "roster_id": 9,
       "settings": {
         "division": 2,
@@ -1331,7 +1328,7 @@
         "wins": 9
       },
       "starters": [
-        "3294",
+        "8183",
         "11584",
         "12512",
         "8137",
@@ -1658,7 +1655,7 @@
         "9224",
         "8148",
         "2449",
-        "8210",
+        "5844",
         "9753",
         "8138",
         "5119",
@@ -2712,14 +2709,13 @@
         "8183",
         "8343",
         "9229",
-        "9479",
         "9997"
       ],
       "roster_id": 9,
       "custom_points": null,
       "matchup_id": 4,
       "starters": [
-        "3294",
+        "8183",
         "11584",
         "12512",
         "8137",
@@ -2761,7 +2757,6 @@
         "8183": 0,
         "8343": 0,
         "9229": 0,
-        "9479": 0,
         "9997": 0,
         "10213": 0,
         "11583": 0,
@@ -3102,7 +3097,7 @@
         "9224",
         "8148",
         "2449",
-        "8210",
+        "5844",
         "9753",
         "8138",
         "5119",
@@ -4763,6 +4758,29 @@
     },
     {
       "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796515661657,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "728665102038966272",
+      "transaction_id": "1435094335535218688",
+      "adds": null,
+      "consenter_ids": [
+        9
+      ],
+      "drops": {
+        "9479": 9
+      },
+      "roster_ids": [
+        9
+      ],
+      "status_updated": 1796515661657,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
       "type": "waiver",
       "metadata": {
         "notes": "Your waiver claim was processed successfully!"
@@ -4779,12 +4797,12 @@
       "adds": {
         "9754": 13
       },
-      "drops": {
-        "12540": 13
-      },
       "consenter_ids": [
         13
       ],
+      "drops": {
+        "12540": 13
+      },
       "roster_ids": [
         13
       ],
@@ -4804,12 +4822,12 @@
       "adds": {
         "3271": 14
       },
-      "drops": {
-        "9754": 14
-      },
       "consenter_ids": [
         14
       ],
+      "drops": {
+        "9754": 14
+      },
       "roster_ids": [
         14
       ],
@@ -4827,12 +4845,12 @@
       "creator": "728665102038966272",
       "transaction_id": "1434204826543071232",
       "adds": null,
-      "drops": {
-        "11370": 9
-      },
       "consenter_ids": [
         9
       ],
+      "drops": {
+        "11370": 9
+      },
       "roster_ids": [
         9
       ],
@@ -4852,12 +4870,12 @@
       "adds": {
         "8280": 10
       },
-      "drops": {
-        "5864": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "5864": 10
+      },
       "roster_ids": [
         10
       ],
@@ -4882,12 +4900,12 @@
       "adds": {
         "7666": 11
       },
-      "drops": {
-        "8311": 11
-      },
       "consenter_ids": [
         11
       ],
+      "drops": {
+        "8311": 11
+      },
       "roster_ids": [
         11
       ],
@@ -8471,7 +8489,7 @@
       "full_name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "age": 22,
+      "age": 23,
       "status": "Active",
       "injury_status": "Questionable",
       "fantasy_positions": [
@@ -12861,7 +12879,7 @@
       "team": "SF",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
