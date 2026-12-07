@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T08:11:22.237Z",
+  "fetched_at": "2026-12-07T21:53:48.032Z",
   "current_week": 13,
   "league": {
     "name": "The D-League",
@@ -128,14 +128,14 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1435464990382395392",
+    "last_message_id": "1435733595015630848",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796604032658,
+    "last_message_time": 1796668072993,
     "last_pinned_message_id": null,
     "draft_id": "1398261761102098432",
     "last_read_id": null,
@@ -1681,6 +1681,7 @@
       "player_map": null,
       "players": [
         "10219",
+        "10891",
         "11564",
         "11604",
         "11628",
@@ -1697,7 +1698,6 @@
         "4070",
         "5850",
         "6786",
-        "7016",
         "7021",
         "7547",
         "8151",
@@ -1735,7 +1735,7 @@
         "13833",
         "13377",
         "4070",
-        "7016",
+        "10891",
         "3973"
       ],
       "taxi": [
@@ -3156,6 +3156,7 @@
       "points": 102,
       "players": [
         "10219",
+        "10891",
         "11564",
         "11604",
         "11628",
@@ -3172,7 +3173,6 @@
         "4070",
         "5850",
         "6786",
-        "7016",
         "7021",
         "7547",
         "8151",
@@ -3196,7 +3196,7 @@
         "13833",
         "13377",
         "4070",
-        "7016",
+        "10891",
         "3973"
       ],
       "starters_points": [
@@ -3220,7 +3220,6 @@
         "4070": 6.5,
         "5850": 9.2,
         "6786": 0,
-        "7016": 0,
         "7021": -0.2,
         "7547": 9.1,
         "8151": 17.5,
@@ -3229,6 +3228,7 @@
         "9228": 20.2,
         "9501": 10.1,
         "10219": 2.7,
+        "10891": 0,
         "11564": 0,
         "11604": 0,
         "11628": 6.8,
@@ -4753,6 +4753,31 @@
         4
       ],
       "status_updated": 1795709863068,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796668072955,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "737718651813244928",
+      "transaction_id": "1435733594856239104",
+      "adds": {
+        "10891": 14
+      },
+      "consenter_ids": [
+        14
+      ],
+      "drops": {
+        "7016": 14
+      },
+      "roster_ids": [
+        14
+      ],
+      "status_updated": 1796668072955,
       "waiver_budget": []
     },
     {
@@ -11402,7 +11427,7 @@
       "player_id": "6806",
       "full_name": "J.K. Dobbins",
       "position": "RB",
-      "team": null,
+      "team": "JAX",
       "age": 27,
       "status": "Active",
       "injury_status": null,
@@ -12110,7 +12135,7 @@
       "team": "BUF",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -12750,7 +12775,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],

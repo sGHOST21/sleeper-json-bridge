@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T08:11:24.089Z",
+  "fetched_at": "2026-12-07T21:53:49.714Z",
   "current_week": 13,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -1381,10 +1381,10 @@
       "adds": {
         "5854": 4
       },
+      "drops": null,
       "consenter_ids": [
         4
       ],
-      "drops": null,
       "roster_ids": [
         4
       ],
@@ -1409,12 +1409,12 @@
       "adds": {
         "5854": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "11564": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -1439,12 +1439,12 @@
       "adds": {
         "KC": 3
       },
-      "consenter_ids": [
-        3
-      ],
       "drops": {
         "IND": 3
       },
+      "consenter_ids": [
+        3
+      ],
       "roster_ids": [
         3
       ],
@@ -1469,10 +1469,10 @@
       "adds": {
         "96": 3
       },
+      "drops": null,
       "consenter_ids": [
         3
       ],
-      "drops": null,
       "roster_ids": [
         3
       ],
@@ -1490,12 +1490,12 @@
       "creator": "1400852933964230656",
       "transaction_id": "1427796300367142912",
       "adds": null,
-      "consenter_ids": [
-        2
-      ],
       "drops": {
         "4037": 2
       },
+      "consenter_ids": [
+        2
+      ],
       "roster_ids": [
         2
       ],
@@ -1515,12 +1515,12 @@
       "adds": {
         "9756": 7
       },
-      "consenter_ids": [
-        7
-      ],
       "drops": {
         "11576": 7
       },
+      "consenter_ids": [
+        7
+      ],
       "roster_ids": [
         7
       ],
@@ -1540,10 +1540,10 @@
       "adds": {
         "13337": 7
       },
+      "drops": null,
       "consenter_ids": [
         7
       ],
-      "drops": null,
       "roster_ids": [
         7
       ],
@@ -1563,12 +1563,12 @@
       "adds": {
         "7042": 3
       },
-      "consenter_ids": [
-        3
-      ],
       "drops": {
         "7567": 3
       },
+      "consenter_ids": [
+        3
+      ],
       "roster_ids": [
         3
       ],
@@ -1588,12 +1588,12 @@
       "adds": {
         "IND": 3
       },
-      "consenter_ids": [
-        3
-      ],
       "drops": {
         "9226": 3
       },
+      "consenter_ids": [
+        3
+      ],
       "roster_ids": [
         3
       ],
@@ -1611,12 +1611,12 @@
       "creator": "1400879577995206656",
       "transaction_id": "1426304043998781440",
       "adds": null,
-      "consenter_ids": [
-        3
-      ],
       "drops": {
         "PHI": 3
       },
+      "consenter_ids": [
+        3
+      ],
       "roster_ids": [
         3
       ],
@@ -1636,12 +1636,12 @@
       "adds": {
         "JAX": 8
       },
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "NE": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -1661,10 +1661,10 @@
       "adds": {
         "12718": 8
       },
+      "drops": null,
       "consenter_ids": [
         8
       ],
-      "drops": null,
       "roster_ids": [
         8
       ],
@@ -1682,12 +1682,12 @@
       "creator": "1401343543036882944",
       "transaction_id": "1426277192056188928",
       "adds": null,
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "10232": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -1707,12 +1707,12 @@
       "adds": {
         "13346": 1
       },
-      "consenter_ids": [
-        1
-      ],
       "drops": {
         "10213": 1
       },
+      "consenter_ids": [
+        1
+      ],
       "roster_ids": [
         1
       ],
@@ -1732,12 +1732,12 @@
       "adds": {
         "12481": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "6806": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -4244,7 +4244,7 @@
       "player_id": "6806",
       "full_name": "J.K. Dobbins",
       "position": "RB",
-      "team": null,
+      "team": "JAX",
       "age": 27,
       "status": "Active",
       "injury_status": null,
@@ -4907,7 +4907,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],

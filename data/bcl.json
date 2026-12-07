@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T08:11:23.221Z",
+  "fetched_at": "2026-12-07T21:53:48.907Z",
   "current_week": 13,
   "league": {
     "name": "Brass City League",
@@ -3348,12 +3348,12 @@
       "adds": {
         "4017": 12
       },
-      "consenter_ids": [
-        12
-      ],
       "drops": {
         "7841": 12
       },
+      "consenter_ids": [
+        12
+      ],
       "roster_ids": [
         12
       ],
@@ -3378,12 +3378,12 @@
       "adds": {
         "8494": 2
       },
-      "consenter_ids": [
-        2
-      ],
       "drops": {
         "5840": 2
       },
+      "consenter_ids": [
+        2
+      ],
       "roster_ids": [
         2
       ],
@@ -3403,12 +3403,12 @@
       "adds": {
         "8395": 6
       },
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "12597": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -3428,10 +3428,10 @@
       "adds": {
         "11727": 6
       },
+      "drops": null,
       "consenter_ids": [
         6
       ],
-      "drops": null,
       "roster_ids": [
         6
       ],
@@ -3449,12 +3449,12 @@
       "creator": "737718651813244928",
       "transaction_id": "1430274567728820224",
       "adds": null,
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "10923": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -3474,12 +3474,12 @@
       "adds": {
         "4066": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "9501": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -3499,10 +3499,10 @@
       "adds": {
         "6125": 6
       },
+      "drops": null,
       "consenter_ids": [
         6
       ],
-      "drops": null,
       "roster_ids": [
         6
       ],
@@ -3522,10 +3522,10 @@
       "adds": {
         "10923": 6
       },
+      "drops": null,
       "consenter_ids": [
         6
       ],
-      "drops": null,
       "roster_ids": [
         6
       ],
@@ -3543,12 +3543,12 @@
       "creator": "737718651813244928",
       "transaction_id": "1429332066364837888",
       "adds": null,
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "8135": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -3568,10 +3568,10 @@
       "adds": {
         "13968": 2
       },
+      "drops": null,
       "consenter_ids": [
         2
       ],
-      "drops": null,
       "roster_ids": [
         2
       ],
@@ -3589,12 +3589,12 @@
       "creator": "1267177164097191936",
       "transaction_id": "1429301380354445312",
       "adds": null,
-      "consenter_ids": [
-        2
-      ],
       "drops": {
         "11647": 2
       },
+      "consenter_ids": [
+        2
+      ],
       "roster_ids": [
         2
       ],
@@ -3614,12 +3614,12 @@
       "adds": {
         "11685": 7
       },
-      "consenter_ids": [
-        7
-      ],
       "drops": {
         "6788": 7
       },
+      "consenter_ids": [
+        7
+      ],
       "roster_ids": [
         7
       ],
@@ -3639,10 +3639,10 @@
       "adds": {
         "7648": 1
       },
+      "drops": null,
       "consenter_ids": [
         1
       ],
-      "drops": null,
       "roster_ids": [
         1
       ],
@@ -3660,12 +3660,12 @@
       "creator": "716111666881851392",
       "transaction_id": "1428884668136058880",
       "adds": null,
-      "consenter_ids": [
-        1
-      ],
       "drops": {
         "8659": 1
       },
+      "consenter_ids": [
+        1
+      ],
       "roster_ids": [
         1
       ],
@@ -3685,12 +3685,12 @@
       "adds": {
         "5017": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "12591": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -3710,12 +3710,12 @@
       "adds": {
         "10927": 10
       },
-      "consenter_ids": [
-        10
-      ],
       "drops": {
         "11579": 10
       },
+      "consenter_ids": [
+        10
+      ],
       "roster_ids": [
         10
       ],
@@ -3735,12 +3735,12 @@
       "adds": {
         "2020": 5
       },
-      "consenter_ids": [
-        5
-      ],
       "drops": {
         "2747": 5
       },
+      "consenter_ids": [
+        5
+      ],
       "roster_ids": [
         5
       ],
@@ -10420,7 +10420,7 @@
       "player_id": "6806",
       "full_name": "J.K. Dobbins",
       "position": "RB",
-      "team": null,
+      "team": "JAX",
       "age": 27,
       "status": "Active",
       "injury_status": null,
@@ -11019,7 +11019,7 @@
       "team": "BUF",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -11571,7 +11571,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
