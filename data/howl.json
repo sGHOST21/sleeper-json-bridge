@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T07:43:07.523Z",
+  "fetched_at": "2026-12-08T20:27:24.759Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -10,7 +10,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -64,6 +64,10 @@
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
     "company_id": null,
     "league_id": "1400845991007019008",
+    "shard": 949,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -109,21 +113,17 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 949,
-    "last_message_id": "1435202336841547776",
+    "last_message_id": "1436084314264576000",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796541411174,
+    "last_message_time": 1796751690978,
     "last_pinned_message_id": null,
-    "draft_id": "1400845992303022080",
     "last_read_id": null,
+    "draft_id": "1400845992303022080",
     "previous_league_id": null,
     "roster_positions": [
       "QB",
@@ -695,16 +695,16 @@
         "wins": 8
       },
       "starters": [
-        "11559",
+        "9228",
         "13345",
         "11584",
         "7564",
         "12514",
         "8131",
         "9224",
-        "8150",
-        "0",
-        "CIN"
+        "11646",
+        "6083",
+        "SF"
       ],
       "taxi": null
     },
@@ -875,7 +875,7 @@
       ],
       "roster_id": 2,
       "custom_points": null,
-      "matchup_id": 1,
+      "matchup_id": 3,
       "starters": [
         "6770",
         "8138",
@@ -948,7 +948,7 @@
       ],
       "roster_id": 3,
       "custom_points": null,
-      "matchup_id": 3,
+      "matchup_id": 1,
       "starters": [
         "96",
         "12507",
@@ -1164,7 +1164,7 @@
       ],
       "roster_id": 6,
       "custom_points": null,
-      "matchup_id": 3,
+      "matchup_id": 2,
       "starters": [
         "4984",
         "3198",
@@ -1236,18 +1236,18 @@
       ],
       "roster_id": 7,
       "custom_points": null,
-      "matchup_id": 4,
+      "matchup_id": 3,
       "starters": [
-        "11559",
+        "9228",
         "13345",
         "11584",
         "7564",
         "12514",
         "8131",
         "9224",
-        "8150",
-        "0",
-        "CIN"
+        "11646",
+        "6083",
+        "SF"
       ],
       "starters_points": [
         0,
@@ -1309,7 +1309,7 @@
       ],
       "roster_id": 8,
       "custom_points": null,
-      "matchup_id": 2,
+      "matchup_id": 4,
       "starters": [
         "11566",
         "8151",

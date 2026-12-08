@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T07:43:05.575Z",
+  "fetched_at": "2026-12-08T20:27:23.052Z",
   "current_week": 14,
   "league": {
     "name": "The D-League",
@@ -12,7 +12,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 100,
       "disable_adds": 0,
       "divisions": 0,
@@ -67,6 +67,10 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 169,
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -124,20 +128,16 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 169,
-    "last_message_id": "1435733595015630848",
+    "last_message_id": "1436070835919007744",
+    "draft_id": "1398261761102098432",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796668072993,
+    "last_message_time": 1796748477491,
     "last_pinned_message_id": null,
-    "draft_id": "1398261761102098432",
     "last_read_id": null,
     "previous_league_id": "1222634114906075136",
     "bracket_id": null,
@@ -1649,19 +1649,19 @@
         "wins": 8
       },
       "starters": [
-        "11566",
-        "8132",
+        "3257",
+        "9753",
         "9224",
         "8148",
         "2449",
-        "5844",
-        "9753",
+        "8131",
         "8138",
-        "2747",
+        "7526",
+        "5119",
         "6125",
-        "2617",
+        "6217",
         "8330",
-        "6217"
+        "2617"
       ],
       "taxi": [
         "13268",
@@ -3090,14 +3090,14 @@
       "matchup_id": 4,
       "starters": [
         "3257",
-        "8138",
+        "9753",
         "9224",
         "8148",
         "2449",
         "8131",
-        "9753",
+        "8138",
         "7526",
-        "2747",
+        "5119",
         "6125",
         "6217",
         "8330",
@@ -7054,7 +7054,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "fantasy_positions": [
         "LB"
       ],
@@ -10250,7 +10250,7 @@
       "team": "MIN",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "DL",
         "LB"
