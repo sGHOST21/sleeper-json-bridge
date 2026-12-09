@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T20:27:24.759Z",
+  "fetched_at": "2026-12-09T05:45:57.340Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -699,10 +699,10 @@
         "13345",
         "11584",
         "7564",
-        "12514",
+        "11646",
         "8131",
         "9224",
-        "11646",
+        "12514",
         "6083",
         "SF"
       ],
@@ -1242,10 +1242,10 @@
         "13345",
         "11584",
         "7564",
-        "12514",
+        "11646",
         "8131",
         "9224",
-        "11646",
+        "12514",
         "6083",
         "SF"
       ],
@@ -3664,7 +3664,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4016,7 +4016,7 @@
       "team": "DAL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
