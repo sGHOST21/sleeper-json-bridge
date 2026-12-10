@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T20:58:47.241Z",
+  "fetched_at": "2026-12-10T09:37:54.431Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -1754,7 +1754,7 @@
       "team": "SEA",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -1842,7 +1842,7 @@
       "team": "CHI",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -2106,7 +2106,7 @@
       "team": "NYG",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -2744,7 +2744,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3250,7 +3250,7 @@
       "team": "LAR",
       "age": 38,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -3514,7 +3514,7 @@
       "team": "GB",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3710,9 +3710,9 @@
       "full_name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "age": 29,
+      "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -3756,7 +3756,7 @@
       "team": "CHI",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3932,7 +3932,7 @@
       "team": "PHI",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4020,7 +4020,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4548,7 +4548,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
