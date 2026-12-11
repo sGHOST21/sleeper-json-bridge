@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T03:27:53.355Z",
+  "fetched_at": "2026-12-11T20:53:09.609Z",
   "current_week": 14,
   "league": {
     "name": "The D-League",
@@ -67,10 +67,11 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
-    "shard": 169,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 169,
+    "last_message_id": "1437203127584444416",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -128,18 +129,22 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1436478116229832704",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_author_avatar": "f0edbf4278f53f9425db175073df6584",
+    "last_author_display_name": "BhanukaM",
+    "last_author_id": "737696652592291840",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796845580683,
+    "last_message_time": 1797018436861,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "draft_id": "1398261761102098432",
     "previous_league_id": "1222634114906075136",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -165,11 +170,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
   "users": [
@@ -1330,7 +1330,7 @@
       "starters": [
         "8183",
         "11584",
-        "12512",
+        "11583",
         "9997",
         "8134",
         "1466",
@@ -1734,7 +1734,7 @@
         "11628",
         "7547",
         "11604",
-        "10219",
+        "12474",
         "5850",
         "13833",
         "13377",
@@ -1955,7 +1955,7 @@
   ],
   "matchups": [
     {
-      "points": 7.4,
+      "points": 10.04,
       "players": [
         "11439",
         "11626",
@@ -2004,7 +2004,7 @@
         "0"
       ],
       "starters_points": [
-        7.4,
+        7.54,
         0,
         0,
         0,
@@ -2013,13 +2013,13 @@
         0,
         0,
         0,
-        0,
+        2.5,
         0,
         0,
         0
       ],
       "players_points": {
-        "1166": 7.4,
+        "1166": 7.54,
         "1373": 0,
         "5843": 0,
         "6083": 0,
@@ -2032,7 +2032,7 @@
         "11439": 0,
         "11626": 0,
         "11637": 0,
-        "11667": 0,
+        "11667": 2.5,
         "11685": 0,
         "12483": 0,
         "12487": 0,
@@ -2201,7 +2201,7 @@
         "6815": 0,
         "7569": 0,
         "7640": 0,
-        "8121": 5.9,
+        "8121": 7.9,
         "8289": 0,
         "8659": 0,
         "8676": 0,
@@ -2399,7 +2399,7 @@
       }
     },
     {
-      "points": 12,
+      "points": 12.3,
       "players": [
         "11557",
         "11565",
@@ -2451,7 +2451,7 @@
         0,
         0,
         0,
-        12,
+        12.3,
         0,
         0,
         0,
@@ -2468,7 +2468,7 @@
         "5001": 0,
         "5189": 0,
         "6788": 0,
-        "6794": 12,
+        "6794": 12.3,
         "6801": 0,
         "6904": 0,
         "7527": 0,
@@ -2478,7 +2478,7 @@
         "8385": 0,
         "9488": 0,
         "9509": 0,
-        "9756": 6.1,
+        "9756": 8,
         "11557": 0,
         "11565": 0,
         "11729": 0,
@@ -2493,7 +2493,7 @@
       }
     },
     {
-      "points": 1.6,
+      "points": 5.8,
       "players": [
         "11539",
         "11646",
@@ -2546,7 +2546,7 @@
         0,
         0,
         0,
-        1.6,
+        5.8,
         0,
         0,
         0,
@@ -2557,7 +2557,7 @@
       ],
       "players_points": {
         "3161": 0,
-        "3214": 1.6,
+        "3214": 5.8,
         "4454": 0,
         "4866": 0,
         "4943": 0,
@@ -2585,7 +2585,7 @@
       }
     },
     {
-      "points": 3.4,
+      "points": 5.5,
       "players": [
         "10927",
         "11620",
@@ -2636,7 +2636,7 @@
       ],
       "starters_points": [
         0,
-        3.4,
+        5.5,
         0,
         0,
         0,
@@ -2657,7 +2657,7 @@
         "4993": 0,
         "5912": 0,
         "6949": 0,
-        "7611": 3.4,
+        "7611": 5.5,
         "8122": 0,
         "8142": 0,
         "8172": 0,
@@ -2716,7 +2716,7 @@
       "starters": [
         "8183",
         "11584",
-        "12512",
+        "11583",
         "9997",
         "8134",
         "1466",
@@ -2762,7 +2762,7 @@
         "11584": 0,
         "11618": 0,
         "11727": 0,
-        "12491": 0.9,
+        "12491": 1.1,
         "12499": 0,
         "12506": 0,
         "12509": 0,
@@ -2773,7 +2773,7 @@
       }
     },
     {
-      "points": 5.9,
+      "points": 8.2,
       "players": [
         "10229",
         "10905",
@@ -2829,7 +2829,7 @@
         0,
         0,
         0,
-        5.9,
+        8.2,
         0,
         0,
         0,
@@ -2839,7 +2839,7 @@
       ],
       "players_points": {
         "2216": 0,
-        "4199": 5.9,
+        "4199": 8.2,
         "4217": 0,
         "4984": 0,
         "5017": 0,
@@ -2965,7 +2965,7 @@
       }
     },
     {
-      "points": 1,
+      "points": 6,
       "players": [
         "10888",
         "11635",
@@ -3022,7 +3022,7 @@
         0,
         0,
         0,
-        1,
+        6,
         0,
         0,
         0,
@@ -3047,7 +3047,7 @@
         "10888": 0,
         "11635": 0,
         "11739": 0,
-        "11792": 1,
+        "11792": 6,
         "12501": 0,
         "12518": 0,
         "12519": 0,
@@ -3059,7 +3059,7 @@
       }
     },
     {
-      "points": 11.8,
+      "points": 16.8,
       "players": [
         "10232",
         "11566",
@@ -3120,7 +3120,7 @@
         0,
         0,
         0,
-        4,
+        9,
         0,
         0
       ],
@@ -3132,7 +3132,7 @@
         "5119": 0,
         "5844": 7.8,
         "6125": 0,
-        "6217": 4,
+        "6217": 9,
         "7526": 0,
         "8131": 0,
         "8132": 0,
@@ -3195,7 +3195,7 @@
         "11628",
         "7547",
         "11604",
-        "10219",
+        "12474",
         "5850",
         "13833",
         "13377",
@@ -3226,13 +3226,13 @@
         "7021": 0,
         "7547": 0,
         "8151": 0,
-        "8408": 9.3,
+        "8408": 10.5,
         "9221": 0,
         "9228": 0,
-        "9501": 3.2,
+        "9501": 6.6,
         "10219": 0,
         "10891": 0,
-        "11292": 2.58,
+        "11292": 4.82,
         "11564": 0,
         "11604": 0,
         "11628": 0,
@@ -6666,7 +6666,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "RB"
       ],
@@ -6820,7 +6820,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -6930,7 +6930,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -7943,7 +7943,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -8075,7 +8075,7 @@
       "team": "ATL",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -8229,7 +8229,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -9421,7 +9421,7 @@
       "team": "BAL",
       "age": 32,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "DL"
       ],
@@ -9927,7 +9927,7 @@
       "team": "PHI",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "TE"
       ],
@@ -10368,7 +10368,7 @@
       "team": "NO",
       "age": 29,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -10656,7 +10656,7 @@
       "team": "CLE",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "LB"
       ],
@@ -10810,7 +10810,7 @@
       "team": "CLE",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -11581,7 +11581,7 @@
       "team": "BAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "WR"
       ],
@@ -11713,7 +11713,7 @@
       "team": "BUF",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -11979,7 +11979,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -12750,7 +12750,7 @@
       "team": "CAR",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "LB"
       ],

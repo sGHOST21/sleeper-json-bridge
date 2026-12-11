@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T03:27:55.270Z",
+  "fetched_at": "2026-12-11T20:53:11.939Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -322,14 +322,14 @@
         "wins": 11
       },
       "starters": [
-        "7523",
+        "3163",
         "9221",
         "9753",
         "7525",
         "7547",
         "4217",
-        "12495",
-        "3163",
+        "9997",
+        "8183",
         "7839",
         "MIN"
       ],
@@ -775,7 +775,7 @@
   "traded_picks": [],
   "matchups": [
     {
-      "points": 10,
+      "points": 11,
       "players": [
         "12474",
         "12495",
@@ -808,7 +808,7 @@
         "7525",
         "7547",
         "4217",
-        "4866",
+        "9997",
         "8183",
         "7839",
         "MIN"
@@ -823,7 +823,7 @@
         0,
         0,
         0,
-        10
+        11
       ],
       "players_points": {
         "3163": 0,
@@ -845,11 +845,11 @@
         "13281": 0,
         "13287": 0,
         "13346": 0,
-        "MIN": 10
+        "MIN": 11
       }
     },
     {
-      "points": 7.28,
+      "points": 6.54,
       "players": [
         "11563",
         "11620",
@@ -895,12 +895,12 @@
         0,
         0,
         0,
-        7.28,
+        6.54,
         0,
         0
       ],
       "players_points": {
-        "1166": 7.28,
+        "1166": 6.54,
         "1945": 0,
         "5846": 0,
         "5927": 0,
@@ -923,7 +923,7 @@
       }
     },
     {
-      "points": 14.5,
+      "points": 15.3,
       "players": [
         "11635",
         "12507",
@@ -965,7 +965,7 @@
         0,
         0,
         0,
-        14.5,
+        15.3,
         0,
         0,
         0,
@@ -978,7 +978,7 @@
         "4035": 0,
         "4881": 0,
         "6650": 0,
-        "6794": 14.5,
+        "6794": 15.3,
         "7042": 0,
         "7553": 0,
         "8110": 0,
@@ -995,7 +995,7 @@
       }
     },
     {
-      "points": 13.2,
+      "points": 17.3,
       "players": [
         "10236",
         "11560",
@@ -1035,7 +1035,7 @@
       "starters_points": [
         0,
         0,
-        3.4,
+        7.5,
         0,
         0,
         9.8,
@@ -1046,13 +1046,13 @@
       ],
       "players_points": {
         "2747": 0,
-        "3214": 2.1,
+        "3214": 7.3,
         "4943": 0,
         "4983": 0,
         "5844": 9.8,
         "5872": 0,
         "5892": 0,
-        "7611": 3.4,
+        "7611": 7.5,
         "8134": 0,
         "10236": 0,
         "11560": 0,
@@ -1259,7 +1259,7 @@
         0
       ],
       "players_points": {
-        "4199": 6.9,
+        "4199": 9.7,
         "6083": 0,
         "7564": 0,
         "8131": 0,
@@ -1268,7 +1268,7 @@
         "9228": 0,
         "9229": 0,
         "9487": 0,
-        "9756": 7.6,
+        "9756": 10,
         "11565": 0,
         "11584": 0,
         "11646": 0,
@@ -2370,7 +2370,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "RB"
       ],
@@ -2414,7 +2414,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -2458,7 +2458,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -2744,7 +2744,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -2832,7 +2832,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
