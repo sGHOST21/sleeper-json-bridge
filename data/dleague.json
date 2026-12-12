@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T20:53:09.609Z",
+  "fetched_at": "2026-12-12T11:06:03.683Z",
   "current_week": 14,
   "league": {
     "name": "The D-League",
@@ -5147,7 +5147,7 @@
       "team": "SEA",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -5873,7 +5873,7 @@
       "team": "NYG",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -6005,7 +6005,7 @@
       "team": "LAC",
       "age": 25,
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -6312,7 +6312,7 @@
       "full_name": "Devaughn Vele",
       "position": "WR",
       "team": "NO",
-      "age": 28,
+      "age": 29,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -6424,7 +6424,7 @@
       "team": "NYG",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -6754,7 +6754,7 @@
       "team": "GB",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -7016,7 +7016,7 @@
       "full_name": "Luther Burden III",
       "position": "WR",
       "team": "CHI",
-      "age": 22,
+      "age": 23,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -8847,7 +8847,7 @@
       "team": "HOU",
       "age": 32,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "DL",
         "LB"
@@ -9927,7 +9927,7 @@
       "team": "PHI",
       "age": 31,
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "fantasy_positions": [
         "TE"
       ],
@@ -10457,7 +10457,7 @@
       "team": "LV",
       "age": 29,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "DL"
       ],
@@ -11339,7 +11339,7 @@
       "team": "PHI",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -11383,7 +11383,7 @@
       "team": "SF",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -11736,7 +11736,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "DL",
         "LB"
@@ -11825,7 +11825,7 @@
       "team": "SEA",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "LB"
       ],
@@ -12353,7 +12353,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -12441,7 +12441,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -13125,7 +13125,7 @@
       "team": "PIT",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -13389,7 +13389,7 @@
       "team": "HOU",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],

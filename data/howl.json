@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T20:53:11.939Z",
+  "fetched_at": "2026-12-12T11:06:05.259Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -1754,7 +1754,7 @@
       "team": "SEA",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -2106,7 +2106,7 @@
       "team": "NYG",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -2236,7 +2236,7 @@
       "full_name": "Devaughn Vele",
       "position": "WR",
       "team": "NO",
-      "age": 28,
+      "age": 29,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -2304,7 +2304,7 @@
       "team": "NYG",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -2392,7 +2392,7 @@
       "team": "GB",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -2544,7 +2544,7 @@
       "full_name": "Luther Burden III",
       "position": "WR",
       "team": "CHI",
-      "age": 22,
+      "age": 23,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -3932,7 +3932,7 @@
       "team": "PHI",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -4482,7 +4482,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4548,7 +4548,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
