@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T11:06:05.259Z",
+  "fetched_at": "2026-12-13T02:54:23.997Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -2016,7 +2016,7 @@
       "full_name": "Brock Bowers",
       "position": "TE",
       "team": "LV",
-      "age": 23,
+      "age": 24,
       "status": "Active",
       "injury_status": "Questionable",
       "fantasy_positions": [
@@ -2854,7 +2854,7 @@
       "team": "IND",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -3624,7 +3624,7 @@
       "team": "JAX",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -4746,7 +4746,7 @@
       "team": "JAX",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],

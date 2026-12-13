@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T11:06:03.683Z",
+  "fetched_at": "2026-12-13T02:54:21.830Z",
   "current_week": 14,
   "league": {
     "name": "The D-League",
@@ -786,7 +786,7 @@
         "5846",
         "7839",
         "10917",
-        "7627",
+        "0",
         "11705",
         "10947"
       ],
@@ -1411,15 +1411,15 @@
       },
       "starters": [
         "4984",
-        "12495",
+        "8228",
         "7594",
-        "10229",
+        "8146",
         "2216",
         "4217",
         "4199",
-        "8228",
+        "10229",
         "7042",
-        "8280",
+        "13363",
         "13375",
         "10905",
         "5017"
@@ -1472,7 +1472,7 @@
       "reserve": [
         "11589",
         "5859",
-        "8205"
+        "5927"
       ],
       "roster_id": 11,
       "settings": {
@@ -2091,7 +2091,7 @@
         "5846",
         "7839",
         "10917",
-        "7627",
+        "0",
         "11705",
         "10947"
       ],
@@ -2809,13 +2809,13 @@
       "matchup_id": 1,
       "starters": [
         "4984",
-        "12495",
+        "8228",
         "7594",
         "8146",
         "2216",
         "4217",
         "4199",
-        "8228",
+        "10229",
         "7042",
         "13363",
         "13375",
@@ -5629,7 +5629,7 @@
       "full_name": "Brock Bowers",
       "position": "TE",
       "team": "LV",
-      "age": 23,
+      "age": 24,
       "status": "Active",
       "injury_status": "Questionable",
       "fantasy_positions": [
@@ -6026,8 +6026,8 @@
       "position": "RB",
       "team": "NYG",
       "age": 27,
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -6906,7 +6906,7 @@
       "full_name": "Jalen Milroe",
       "position": "QB",
       "team": "SEA",
-      "age": 23,
+      "age": 24,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -8605,7 +8605,7 @@
       "team": "IND",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -10413,7 +10413,7 @@
       "team": "JAX",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -12528,8 +12528,8 @@
       "position": "RB",
       "team": "DET",
       "age": 27,
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -12659,7 +12659,7 @@
       "full_name": "Nakobe Dean",
       "position": "LB",
       "team": "LV",
-      "age": 25,
+      "age": 26,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -13014,8 +13014,8 @@
       "position": "RB",
       "team": "PHI",
       "age": 24,
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -13235,7 +13235,7 @@
       "team": "JAX",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],

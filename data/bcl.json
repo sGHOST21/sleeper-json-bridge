@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T11:06:04.460Z",
+  "fetched_at": "2026-12-13T02:54:23.065Z",
   "current_week": 14,
   "league": {
     "name": "Brass City League",
@@ -786,8 +786,7 @@
         "8210"
       ],
       "reserve": [
-        "7567",
-        "8205"
+        "7567"
       ],
       "roster_id": 5,
       "settings": {
@@ -4861,7 +4860,7 @@
       "full_name": "Brock Bowers",
       "position": "TE",
       "team": "LV",
-      "age": 23,
+      "age": 24,
       "status": "Active",
       "injury_status": "Questionable",
       "fantasy_positions": [
@@ -5258,8 +5257,8 @@
       "position": "WR",
       "team": "WAS",
       "age": 25,
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "WR"
       ],
@@ -5280,8 +5279,8 @@
       "position": "RB",
       "team": "NYG",
       "age": 27,
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -7707,7 +7706,7 @@
       "team": "IND",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -9294,7 +9293,7 @@
       "team": "JAX",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -11014,8 +11013,8 @@
       "position": "RB",
       "team": "DET",
       "age": 27,
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -11079,7 +11078,7 @@
       "full_name": "Nakobe Dean",
       "position": "LB",
       "team": "LV",
-      "age": 25,
+      "age": 26,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -11634,7 +11633,7 @@
       "team": "JAX",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
