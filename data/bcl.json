@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T02:54:23.065Z",
+  "fetched_at": "2026-12-13T17:42:59.710Z",
   "current_week": 14,
   "league": {
     "name": "Brass City League",
@@ -67,12 +67,13 @@
       "daily_waivers_last_ran": 6
     },
     "avatar": "71eb884a69970234d6aab2bcc692e78f",
-    "league_id": "1387554218847502336",
     "company_id": null,
+    "league_id": "1387554218847502336",
     "shard": 134,
     "season": "2026",
     "season_type": "regular",
     "sport": "nfl",
+    "last_message_id": "1437886481870909440",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -130,21 +131,17 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1437207660448468992",
-    "last_author_avatar": "e9e60299e9e4d98d837e7b64f2118586",
-    "last_author_display_name": "Shanei",
-    "last_author_id": "737708656518385664",
-    "last_author_is_bot": false,
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797019517583,
+    "last_message_time": 1797181361219,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1387554218864291840",
+    "last_read_id": null,
     "previous_league_id": "1222634893318561792",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -171,6 +168,9 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 12
@@ -522,7 +522,6 @@
         "11610",
         "11624",
         "11665",
-        "11731",
         "11834",
         "12517",
         "12634",
@@ -542,6 +541,7 @@
         "6790",
         "6806",
         "8121",
+        "8135",
         "8183",
         "9479"
       ],
@@ -567,13 +567,13 @@
       "starters": [
         "8183",
         "6806",
-        "6790",
+        "11577",
         "11834",
         "8121",
         "9479",
         "11624",
-        "11577",
-        "13968",
+        "8135",
+        "13545",
         "13377",
         "10898",
         "13371",
@@ -679,6 +679,7 @@
         "11628",
         "11655",
         "12185",
+        "12472",
         "12492",
         "12504",
         "12506",
@@ -694,7 +695,6 @@
         "5947",
         "5967",
         "6141",
-        "6528",
         "6770",
         "8119",
         "8132",
@@ -726,7 +726,7 @@
       "starters": [
         "6770",
         "5967",
-        "10219",
+        "12472",
         "13279",
         "5947",
         "11604",
@@ -886,16 +886,16 @@
         "wins": 10
       },
       "starters": [
-        "11557",
-        "9221",
+        "9758",
         "7543",
+        "12534",
         "5872",
         "12526",
-        "7002",
+        "9480",
         "11635",
         "12501",
         "11539",
-        "7627",
+        "3973",
         "0",
         "8395",
         "6125"
@@ -1055,7 +1055,7 @@
         "5045",
         "12499",
         "1945",
-        "11760",
+        "5991",
         "5840",
         "5876",
         "11470"
@@ -1366,7 +1366,7 @@
         "11584",
         "7594",
         "9997",
-        "2449",
+        "9500",
         "12518",
         "12469",
         "11586",
@@ -1624,7 +1624,6 @@
         "11610",
         "11624",
         "11665",
-        "11731",
         "11834",
         "12517",
         "12634",
@@ -1644,6 +1643,7 @@
         "6790",
         "6806",
         "8121",
+        "8135",
         "8183",
         "9479"
       ],
@@ -1653,13 +1653,13 @@
       "starters": [
         "8183",
         "6806",
-        "6790",
+        "11577",
         "11834",
         "8121",
         "9479",
         "11624",
-        "11577",
-        "13968",
+        "8135",
+        "13545",
         "13377",
         "10898",
         "13371",
@@ -1684,6 +1684,7 @@
         "6790": 0,
         "6806": 0,
         "8121": 7.9,
+        "8135": 0,
         "8183": 0,
         "9479": 0,
         "10898": 0,
@@ -1692,7 +1693,6 @@
         "11610": 0,
         "11624": 0,
         "11665": 0,
-        "11731": 0,
         "11834": 0,
         "12517": 0,
         "12634": 0,
@@ -1812,6 +1812,7 @@
         "11628",
         "11655",
         "12185",
+        "12472",
         "12492",
         "12504",
         "12506",
@@ -1827,7 +1828,6 @@
         "5947",
         "5967",
         "6141",
-        "6528",
         "6770",
         "8119",
         "8132",
@@ -1842,7 +1842,7 @@
       "starters": [
         "6770",
         "5967",
-        "10219",
+        "12472",
         "13279",
         "5947",
         "11604",
@@ -1877,7 +1877,6 @@
         "5947": 0,
         "5967": 0,
         "6141": 0,
-        "6528": 0,
         "6770": 0,
         "8119": 0,
         "8132": 0,
@@ -1891,6 +1890,7 @@
         "11628": 0,
         "11655": 0,
         "12185": 0,
+        "12472": 0,
         "12492": 0,
         "12504": 0,
         "12506": 0,
@@ -2034,16 +2034,16 @@
       "custom_points": null,
       "matchup_id": 6,
       "starters": [
-        "11557",
-        "9221",
+        "9758",
         "7543",
+        "12534",
         "5872",
         "12526",
-        "7002",
+        "9480",
         "11635",
         "12501",
         "11539",
-        "7627",
+        "3973",
         "0",
         "8395",
         "6125"
@@ -2224,7 +2224,7 @@
         "5045",
         "12499",
         "1945",
-        "11760",
+        "5991",
         "5840",
         "5876",
         "11470"
@@ -2600,7 +2600,7 @@
         "11584",
         "7594",
         "9997",
-        "2449",
+        "9500",
         "12518",
         "12469",
         "11586",
@@ -3809,6 +3809,56 @@
         12
       ],
       "status_updated": 1796208699846,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797181361171,
+      "settings": null,
+      "leg": 14,
+      "draft_picks": [],
+      "creator": "1267177164097191936",
+      "transaction_id": "1437886481673764864",
+      "adds": {
+        "8135": 2
+      },
+      "drops": {
+        "11731": 2
+      },
+      "consenter_ids": [
+        2
+      ],
+      "roster_ids": [
+        2
+      ],
+      "status_updated": 1797181361171,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797166084605,
+      "settings": null,
+      "leg": 14,
+      "draft_picks": [],
+      "creator": "733456145330585600",
+      "transaction_id": "1437822407111868416",
+      "adds": {
+        "12472": 4
+      },
+      "drops": {
+        "6528": 4
+      },
+      "consenter_ids": [
+        4
+      ],
+      "roster_ids": [
+        4
+      ],
+      "status_updated": 1797166084605,
       "waiver_budget": []
     },
     {
@@ -5714,6 +5764,28 @@
       "sportradar_id": "6ea71d26-623a-4178-a93a-215678244902",
       "fantasy_data_id": 25889
     },
+    "12472": {
+      "player_id": "12472",
+      "full_name": "Raheim Sanders",
+      "position": "RB",
+      "team": "CLE",
+      "age": 24,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "height": "72",
+      "weight": "230",
+      "years_exp": 1,
+      "college": "South Carolina",
+      "birth_date": "2002-06-08",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 18526,
+      "sportradar_id": "09b7c5d0-23ca-11f0-97f8-1902f784caec",
+      "fantasy_data_id": 26080
+    },
     "12474": {
       "player_id": "12474",
       "full_name": "Woody Marks",
@@ -5941,7 +6013,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -7153,7 +7225,7 @@
       "team": "BAL",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -8322,7 +8394,7 @@
       "team": "TB",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
@@ -9226,7 +9298,7 @@
       "team": "NO",
       "age": 29,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "DL",
         "LB"
@@ -9646,7 +9718,7 @@
       "team": "CHI",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -10176,7 +10248,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -10464,7 +10536,7 @@
       "team": "NYJ",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "LB"
       ],
@@ -11014,7 +11086,7 @@
       "team": "DET",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -11391,7 +11463,7 @@
       "team": "DET",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -11765,7 +11837,7 @@
       "team": "HOU",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],

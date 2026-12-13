@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T02:54:23.997Z",
+  "fetched_at": "2026-12-13T17:43:00.576Z",
   "current_week": 14,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -64,6 +64,11 @@
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
     "company_id": null,
     "league_id": "1400845991007019008",
+    "last_message_id": "1437828693723475968",
+    "sport": "nfl",
+    "shard": 949,
+    "season": "2026",
+    "season_type": "regular",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -109,18 +114,13 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 949,
-    "last_message_id": "1436379574928695296",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796822086607,
+    "last_message_time": 1797167583451,
     "last_pinned_message_id": null,
     "draft_id": "1400845992303022080",
     "last_read_id": null,
@@ -323,7 +323,7 @@
       },
       "starters": [
         "3163",
-        "9221",
+        "4866",
         "9753",
         "7525",
         "7547",
@@ -657,7 +657,6 @@
       "owner_id": "1401317827809398784",
       "player_map": null,
       "players": [
-        "11565",
         "11584",
         "11646",
         "11834",
@@ -674,6 +673,7 @@
         "9229",
         "9487",
         "9756",
+        "CHI",
         "CIN",
         "SF"
       ],
@@ -701,9 +701,9 @@
         "11646",
         "8131",
         "12534",
-        "12514",
+        "9229",
         "6083",
-        "SF"
+        "CHI"
       ],
       "taxi": null
     },
@@ -803,7 +803,7 @@
       "matchup_id": 4,
       "starters": [
         "3163",
-        "9221",
+        "4866",
         "9753",
         "7525",
         "7547",
@@ -1211,7 +1211,6 @@
     {
       "points": 0,
       "players": [
-        "11565",
         "11584",
         "11646",
         "11834",
@@ -1228,6 +1227,7 @@
         "9229",
         "9487",
         "9756",
+        "CHI",
         "CIN",
         "SF"
       ],
@@ -1242,9 +1242,9 @@
         "11646",
         "8131",
         "12534",
-        "12514",
+        "9229",
         "6083",
-        "SF"
+        "CHI"
       ],
       "starters_points": [
         0,
@@ -1269,13 +1269,13 @@
         "9229": 0,
         "9487": 0,
         "9756": 10,
-        "11565": 0,
         "11584": 0,
         "11646": 0,
         "11834": 0,
         "12514": 0,
         "12534": 0,
         "13345": 0,
+        "CHI": 0,
         "CIN": 0,
         "SF": 0
       }
@@ -1582,6 +1582,31 @@
         4
       ],
       "status_updated": 1796223708987,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797167583421,
+      "settings": null,
+      "leg": 14,
+      "draft_picks": [],
+      "creator": "1401317827809398784",
+      "transaction_id": "1437828693601824768",
+      "adds": {
+        "CHI": 7
+      },
+      "drops": {
+        "11565": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1797167583421,
       "waiver_budget": []
     },
     {
@@ -2370,7 +2395,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -3756,7 +3781,7 @@
       "team": "CHI",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -4020,7 +4045,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -4614,7 +4639,7 @@
       "team": "DET",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -5030,6 +5055,28 @@
       "full_name": "Carolina Panthers",
       "position": "DEF",
       "team": "CAR",
+      "age": null,
+      "status": null,
+      "injury_status": null,
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "height": null,
+      "weight": null,
+      "years_exp": null,
+      "college": null,
+      "birth_date": null,
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": null,
+      "sportradar_id": null,
+      "fantasy_data_id": null
+    },
+    "CHI": {
+      "player_id": "CHI",
+      "full_name": "Chicago Bears",
+      "position": "DEF",
+      "team": "CHI",
       "age": null,
       "status": null,
       "injury_status": null,
