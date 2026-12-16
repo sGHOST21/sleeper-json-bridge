@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T12:24:26.544Z",
+  "fetched_at": "2026-12-16T21:44:19.053Z",
   "current_week": 15,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -517,9 +517,9 @@
         "4983",
         "5844",
         "12501",
-        "12489",
+        "4943",
         "2747",
-        "DET"
+        "SEA"
       ],
       "taxi": null
     },
@@ -696,7 +696,7 @@
       "starters": [
         "9228",
         "13345",
-        "11584",
+        "9224",
         "7564",
         "11646",
         "8131",
@@ -1028,9 +1028,9 @@
         "4983",
         "5844",
         "12501",
-        "12489",
+        "4943",
         "2747",
-        "DET"
+        "SEA"
       ],
       "starters_points": [
         0,
@@ -1237,7 +1237,7 @@
       "starters": [
         "9228",
         "13345",
-        "11584",
+        "9224",
         "7564",
         "11646",
         "8131",
@@ -1847,7 +1847,7 @@
       "team": "TB",
       "age": 24,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2243,7 +2243,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2287,7 +2287,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -3343,7 +3343,7 @@
       "team": "MIN",
       "age": 29,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -3497,7 +3497,7 @@
       "team": "TEN",
       "age": 29,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3871,7 +3871,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -3937,7 +3937,7 @@
       "team": "DAL",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4157,7 +4157,7 @@
       "team": "WAS",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -4311,7 +4311,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -4552,8 +4552,8 @@
       "position": "TE",
       "team": "GB",
       "age": 26,
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "TE"
       ],
