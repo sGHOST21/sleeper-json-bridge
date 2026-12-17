@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T16:34:53.481Z",
+  "fetched_at": "2026-12-17T21:13:11.771Z",
   "current_week": 15,
   "league": {
     "name": "Brass City League",
@@ -1370,7 +1370,7 @@
         "9997",
         "2449",
         "12518",
-        "9500",
+        "12469",
         "11646",
         "7839",
         "8385",
@@ -2606,7 +2606,7 @@
         "9997",
         "2449",
         "12518",
-        "9500",
+        "12469",
         "11646",
         "7839",
         "8385",
@@ -7078,7 +7078,7 @@
       "team": "ATL",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -7565,7 +7565,7 @@
       "team": "IND",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -8732,7 +8732,7 @@
       "team": "PHI",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "TE"
       ],
@@ -9174,7 +9174,7 @@
       "team": "TEN",
       "age": 29,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -9593,7 +9593,7 @@
       "team": "WAS",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -10829,7 +10829,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
