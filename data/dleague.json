@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T02:25:25.844Z",
+  "fetched_at": "2026-12-17T09:50:25.656Z",
   "current_week": 15,
   "league": {
     "name": "The D-League",
@@ -1239,8 +1239,8 @@
       "settings": {
         "division": 2,
         "fpts": 1584,
-        "fpts_against": 1849,
-        "fpts_against_decimal": 62,
+        "fpts_against": 1850,
+        "fpts_against_decimal": 12,
         "fpts_decimal": 20,
         "losses": 9,
         "ppts": 1798,
@@ -1575,7 +1575,7 @@
       },
       "starters": [
         "4892",
-        "8150",
+        "7588",
         "6813",
         "12519",
         "7564",
@@ -1645,10 +1645,10 @@
         "fpts": 1821,
         "fpts_against": 1739,
         "fpts_against_decimal": 60,
-        "fpts_decimal": 6,
+        "fpts_decimal": 56,
         "losses": 5,
         "ppts": 2217,
-        "ppts_decimal": 20,
+        "ppts_decimal": 70,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 90,
@@ -3009,7 +3009,7 @@
       "matchup_id": 1,
       "starters": [
         "4892",
-        "8150",
+        "7588",
         "6813",
         "12519",
         "7564",
