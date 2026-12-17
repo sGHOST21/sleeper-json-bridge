@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T21:44:19.053Z",
+  "fetched_at": "2026-12-17T02:25:27.648Z",
   "current_week": 15,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -1891,7 +1891,7 @@
       "team": "LV",
       "age": 24,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -2221,7 +2221,7 @@
       "team": "JAX",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2529,7 +2529,7 @@
       "team": "LAR",
       "age": 24,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -2793,7 +2793,7 @@
       "team": "PIT",
       "age": 35,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "K"
       ],
@@ -3387,7 +3387,7 @@
       "team": "GB",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3585,7 +3585,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -4795,7 +4795,7 @@
       "team": "BAL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
