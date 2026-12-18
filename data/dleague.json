@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T13:52:52.185Z",
+  "fetched_at": "2026-12-18T18:54:45.288Z",
   "current_week": 15,
   "league": {
     "name": "The D-League",
@@ -1011,10 +1011,10 @@
         "6130",
         "12534",
         "13298",
-        "6783",
+        "13276",
         "13349",
         "9511",
-        "6039",
+        "11625",
         "11786",
         "5991",
         "6302",
@@ -2351,10 +2351,10 @@
         "6130",
         "12534",
         "13298",
-        "6783",
+        "13276",
         "13349",
         "9511",
-        "6039",
+        "11625",
         "11786",
         "5991",
         "6302",
@@ -4818,7 +4818,7 @@
       "player_id": "11439",
       "full_name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": "LAC",
+      "team": null,
       "age": 26,
       "status": "Active",
       "injury_status": null,
@@ -5195,7 +5195,7 @@
       "team": "TB",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -6604,7 +6604,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -9095,7 +9095,7 @@
       "team": "BAL",
       "age": 32,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "IR",
       "fantasy_positions": [
         "DL"
       ],
@@ -10352,7 +10352,7 @@
       "team": "CIN",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -10528,7 +10528,7 @@
       "team": "WAS",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -10881,7 +10881,7 @@
       "team": "JAX",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "QB"
       ],
@@ -11013,7 +11013,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
