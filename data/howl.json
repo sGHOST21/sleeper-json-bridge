@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T21:13:12.739Z",
+  "fetched_at": "2026-12-18T00:37:06.208Z",
   "current_week": 15,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -700,7 +700,7 @@
         "7564",
         "11646",
         "8131",
-        "12534",
+        "9487",
         "9229",
         "6083",
         "SF"
@@ -1241,7 +1241,7 @@
         "7564",
         "11646",
         "8131",
-        "12534",
+        "9487",
         "9229",
         "6083",
         "SF"
@@ -1876,7 +1876,7 @@
       "full_name": "Jayden Daniels",
       "position": "QB",
       "team": "WAS",
-      "age": 25,
+      "age": 26,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -2648,7 +2648,7 @@
       "team": "LAR",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -2956,7 +2956,7 @@
       "team": "SF",
       "age": 33,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -3154,7 +3154,7 @@
       "team": "NO",
       "age": 31,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3198,7 +3198,7 @@
       "team": "KC",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -3550,7 +3550,7 @@
       "team": "SF",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -3682,7 +3682,7 @@
       "team": "CIN",
       "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -4122,7 +4122,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -4276,7 +4276,7 @@
       "team": "WAS",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4430,7 +4430,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4496,7 +4496,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -4694,7 +4694,7 @@
       "team": "JAX",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -4848,7 +4848,7 @@
       "team": "SEA",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],

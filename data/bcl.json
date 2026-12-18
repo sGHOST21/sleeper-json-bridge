@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T21:13:11.771Z",
+  "fetched_at": "2026-12-18T00:37:05.371Z",
   "current_week": 15,
   "league": {
     "name": "Brass City League",
@@ -67,13 +67,13 @@
       "daily_waivers_last_ran": 6
     },
     "avatar": "71eb884a69970234d6aab2bcc692e78f",
-    "league_id": "1387554218847502336",
     "company_id": null,
+    "league_id": "1387554218847502336",
+    "last_message_id": "1439446611552919552",
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
     "shard": 134,
-    "last_message_id": "1439040624425734144",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -131,22 +131,20 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "draft_id": "1387554218864291840",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797456530246,
+    "last_message_time": 1797553325120,
     "last_pinned_message_id": null,
+    "draft_id": "1387554218864291840",
     "last_read_id": null,
     "previous_league_id": "1222634893318561792",
     "bracket_id": 1438815682723610600,
     "bracket_overrides_id": 1438923891929022500,
     "group_id": null,
-    "loser_bracket_id": 1438815682727805000,
-    "loser_bracket_overrides_id": 1438923891983528000,
     "roster_positions": [
       "QB",
       "RB",
@@ -173,6 +171,8 @@
       "BN",
       "BN"
     ],
+    "loser_bracket_id": 1438815682727805000,
+    "loser_bracket_overrides_id": 1438923891983528000,
     "total_rosters": 12
   },
   "users": [
@@ -701,8 +701,7 @@
         "8119",
         "8132",
         "8289",
-        "8343",
-        "9504"
+        "8343"
       ],
       "reserve": [
         "10232",
@@ -729,7 +728,7 @@
         "5967",
         "8132",
         "13279",
-        "5947",
+        "12492",
         "11604",
         "13296",
         "12506",
@@ -740,7 +739,6 @@
         "6141"
       ],
       "taxi": [
-        "12492",
         "12535",
         "13317"
       ]
@@ -780,10 +778,10 @@
         "7564",
         "7567",
         "7611",
+        "8111",
         "8112",
         "8148",
-        "8205",
-        "8210"
+        "8205"
       ],
       "reserve": [
         "7567"
@@ -810,7 +808,7 @@
         "12489",
         "8112",
         "7564",
-        "8210",
+        "8111",
         "7611",
         "8148",
         "2020",
@@ -1290,7 +1288,7 @@
         "11603",
         "9487",
         "4199",
-        "2747",
+        "11533",
         "13363",
         "11667",
         "8339",
@@ -1835,8 +1833,7 @@
         "8119",
         "8132",
         "8289",
-        "8343",
-        "9504"
+        "8343"
       ],
       "roster_id": 4,
       "custom_points": null,
@@ -1846,7 +1843,7 @@
         "5967",
         "8132",
         "13279",
-        "5947",
+        "12492",
         "11604",
         "13296",
         "12506",
@@ -1884,7 +1881,6 @@
         "8132": 0,
         "8289": 0,
         "8343": 0,
-        "9504": 0,
         "10219": 0,
         "10232": 0,
         "11604": 0,
@@ -1930,10 +1926,10 @@
         "7564",
         "7567",
         "7611",
+        "8111",
         "8112",
         "8148",
-        "8205",
-        "8210"
+        "8205"
       ],
       "roster_id": 5,
       "custom_points": null,
@@ -1944,7 +1940,7 @@
         "12489",
         "8112",
         "7564",
-        "8210",
+        "8111",
         "7611",
         "8148",
         "2020",
@@ -1979,10 +1975,10 @@
         "7564": 0,
         "7567": 0,
         "7611": 0,
+        "8111": 0,
         "8112": 0,
         "8148": 0,
         "8205": 0,
-        "8210": 0,
         "11560": 0,
         "11575": 0,
         "11579": 0,
@@ -2510,7 +2506,7 @@
         "11603",
         "9487",
         "4199",
-        "2747",
+        "11533",
         "13363",
         "11667",
         "8339",
@@ -3738,6 +3734,54 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1797553325088,
+      "settings": null,
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "733463671744880640",
+      "transaction_id": "1439446611418677248",
+      "adds": {
+        "8111": 5
+      },
+      "drops": {
+        "8210": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "roster_ids": [
+        5
+      ],
+      "status_updated": 1797553325088,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797550023945,
+      "settings": null,
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "733456145330585600",
+      "transaction_id": "1439432765421400064",
+      "adds": null,
+      "drops": {
+        "9504": 4
+      },
+      "consenter_ids": [
+        4
+      ],
+      "roster_ids": [
+        4
+      ],
+      "status_updated": 1797550023945,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1797456530221,
       "settings": null,
       "leg": 15,
@@ -3747,10 +3791,10 @@
       "adds": {
         "13421": 12
       },
+      "drops": null,
       "consenter_ids": [
         12
       ],
-      "drops": null,
       "roster_ids": [
         12
       ],
@@ -3768,12 +3812,12 @@
       "creator": "737708656518385664",
       "transaction_id": "1439039682879983616",
       "adds": null,
-      "consenter_ids": [
-        12
-      ],
       "drops": {
         "3257": 12
       },
+      "consenter_ids": [
+        12
+      ],
       "roster_ids": [
         12
       ],
@@ -3793,12 +3837,12 @@
       "adds": {
         "9225": 2
       },
-      "consenter_ids": [
-        2
-      ],
       "drops": {
         "12634": 2
       },
+      "consenter_ids": [
+        2
+      ],
       "roster_ids": [
         2
       ],
@@ -3816,12 +3860,12 @@
       "creator": "733463671744880640",
       "transaction_id": "1438910856837472256",
       "adds": null,
-      "consenter_ids": [
-        5
-      ],
       "drops": {
         "10226": 5
       },
+      "consenter_ids": [
+        5
+      ],
       "roster_ids": [
         5
       ],
@@ -3841,10 +3885,10 @@
       "adds": {
         "12787": 6
       },
+      "drops": null,
       "consenter_ids": [
         6
       ],
-      "drops": null,
       "roster_ids": [
         6
       ],
@@ -3864,10 +3908,10 @@
       "adds": {
         "11668": 7
       },
+      "drops": null,
       "consenter_ids": [
         7
       ],
-      "drops": null,
       "roster_ids": [
         7
       ],
@@ -4081,7 +4125,7 @@
       "team": "PHI",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "DL"
       ],
@@ -4433,7 +4477,7 @@
       "full_name": "Jayden Daniels",
       "position": "QB",
       "team": "WAS",
-      "age": 25,
+      "age": 26,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -4787,7 +4831,7 @@
       "team": "NYJ",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -5117,7 +5161,7 @@
       "team": "CLE",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "DL"
       ],
@@ -5600,7 +5644,7 @@
       "full_name": "Jack Bech",
       "position": "WR",
       "team": "LV",
-      "age": 23,
+      "age": 24,
       "status": "Active",
       "injury_status": "Questionable",
       "fantasy_positions": [
@@ -5998,7 +6042,7 @@
       "team": "LAC",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
@@ -6572,7 +6616,7 @@
       "team": "LAR",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -6924,7 +6968,7 @@
       "team": "MIA",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -7519,7 +7563,7 @@
       "full_name": "De'Zhaun Stribling",
       "position": "WR",
       "team": "SF",
-      "age": 23,
+      "age": 24,
       "status": "Inactive",
       "injury_status": "IR",
       "fantasy_positions": [
@@ -7807,7 +7851,7 @@
       "team": "SF",
       "age": 33,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -8159,7 +8203,7 @@
       "team": "NO",
       "age": 31,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -8225,7 +8269,7 @@
       "team": "KC",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -8358,7 +8402,7 @@
       "team": "CIN",
       "age": 31,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -8997,7 +9041,7 @@
       "team": "SF",
       "age": 30,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -9083,7 +9127,7 @@
       "full_name": "Carl Granderson",
       "position": "DE",
       "team": "NO",
-      "age": 29,
+      "age": 30,
       "status": "Active",
       "injury_status": null,
       "fantasy_positions": [
@@ -9439,7 +9483,7 @@
       "team": "CIN",
       "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -10189,7 +10233,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -10359,6 +10403,28 @@
       "rotowire_id": 15947,
       "sportradar_id": "f46eab3d-d7dd-4420-b3f9-6da9ac1308ab",
       "fantasy_data_id": 23138
+    },
+    "8111": {
+      "player_id": "8111",
+      "full_name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "age": 27,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "TE"
+      ],
+      "height": "77",
+      "weight": "247",
+      "years_exp": 4,
+      "college": "Washington",
+      "birth_date": "1999-04-15",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 16032,
+      "sportradar_id": "f23517bd-ae85-484a-8ecb-1f7a2d851e48",
+      "fantasy_data_id": 23134
     },
     "8112": {
       "player_id": "8112",
@@ -10587,7 +10653,7 @@
       "team": "WAS",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -10741,7 +10807,7 @@
       "team": "LAR",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -10829,7 +10895,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -10873,7 +10939,7 @@
       "team": "DET",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -11492,7 +11558,7 @@
       "team": "JAX",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -11756,7 +11822,7 @@
       "team": "SEA",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
