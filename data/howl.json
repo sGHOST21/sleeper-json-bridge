@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:26:00.698Z",
+  "fetched_at": "2026-12-19T22:09:15.857Z",
   "current_week": 15,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -775,7 +775,7 @@
   "traded_picks": [],
   "matchups": [
     {
-      "points": 37.38,
+      "points": 41.98,
       "players": [
         "12469",
         "12474",
@@ -815,9 +815,9 @@
       ],
       "starters_points": [
         0,
+        2.6,
         0,
-        0,
-        0,
+        2,
         0,
         13.8,
         0,
@@ -828,9 +828,9 @@
       "players_points": {
         "3163": 0,
         "4217": 13.8,
-        "4866": 0,
+        "4866": 2.6,
         "7523": 0,
-        "7525": 0,
+        "7525": 2,
         "7547": 0,
         "7839": 0,
         "8146": 0,
@@ -995,7 +995,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 10,
       "players": [
         "10236",
         "11560",
@@ -1042,7 +1042,7 @@
         0,
         0,
         0,
-        0
+        10
       ],
       "players_points": {
         "2747": 0,
@@ -1063,7 +1063,7 @@
         "12489": 0,
         "12501": 0,
         "DET": 0,
-        "SEA": 0
+        "SEA": 10
       }
     },
     {
@@ -4122,7 +4122,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4848,7 +4848,7 @@
       "team": "SEA",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
