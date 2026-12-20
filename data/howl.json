@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T22:09:15.857Z",
+  "fetched_at": "2026-12-20T00:57:39.736Z",
   "current_week": 15,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -62,8 +62,8 @@
       "daily_waivers_last_ran": 6
     },
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
-    "company_id": null,
     "league_id": "1400845991007019008",
+    "company_id": null,
     "shard": 949,
     "season": "2026",
     "season_type": "regular",
@@ -113,16 +113,16 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
-    "last_message_id": "1439362200513810432",
+    "last_message_id": "1440174128769302528",
+    "draft_id": "1400845992303022080",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797533199961,
+    "last_message_time": 1797726778742,
     "last_pinned_message_id": null,
-    "draft_id": "1400845992303022080",
     "last_read_id": null,
     "previous_league_id": null,
     "roster_positions": [
@@ -146,9 +146,9 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
     "bracket_id": 1438826943783923700,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": 1438826943788118000,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -657,10 +657,10 @@
       "owner_id": "1401317827809398784",
       "player_map": null,
       "players": [
-        "11584",
         "11646",
         "11834",
         "12514",
+        "12533",
         "12534",
         "13345",
         "4199",
@@ -775,7 +775,7 @@
   "traded_picks": [],
   "matchups": [
     {
-      "points": 41.98,
+      "points": 72.58,
       "players": [
         "12469",
         "12474",
@@ -815,9 +815,9 @@
       ],
       "starters_points": [
         0,
-        2.6,
-        0,
-        2,
+        7.6,
+        7.7,
+        19.9,
         0,
         13.8,
         0,
@@ -828,16 +828,16 @@
       "players_points": {
         "3163": 0,
         "4217": 13.8,
-        "4866": 2.6,
+        "4866": 7.6,
         "7523": 0,
-        "7525": 2,
+        "7525": 19.9,
         "7547": 0,
         "7839": 0,
         "8146": 0,
         "8183": 23.58,
         "9221": 0,
         "9506": 0,
-        "9753": 0,
+        "9753": 7.7,
         "9997": 0,
         "12469": 0,
         "12474": 0,
@@ -995,7 +995,7 @@
       }
     },
     {
-      "points": 10,
+      "points": 39.74,
       "players": [
         "10236",
         "11560",
@@ -1040,14 +1040,14 @@
         0,
         0,
         0,
-        0,
-        0,
-        10
+        16.74,
+        15,
+        8
       ],
       "players_points": {
-        "2747": 0,
+        "2747": 15,
         "3214": 0,
-        "4943": 0,
+        "4943": 16.74,
         "4983": 0,
         "5844": 0,
         "5872": 9.5,
@@ -1063,7 +1063,7 @@
         "12489": 0,
         "12501": 0,
         "DET": 0,
-        "SEA": 10
+        "SEA": 8
       }
     },
     {
@@ -1188,7 +1188,7 @@
       ],
       "players_points": {
         "3198": 0,
-        "4039": 0,
+        "4039": 16.6,
         "4046": 0,
         "4984": 0,
         "5001": 0,
@@ -1200,7 +1200,7 @@
         "9758": 0,
         "10229": 0,
         "10859": 0,
-        "11435": 0,
+        "11435": 11.6,
         "11533": 0,
         "11581": 0,
         "13424": 0,
@@ -1211,10 +1211,10 @@
     {
       "points": 10,
       "players": [
-        "11584",
         "11646",
         "11834",
         "12514",
+        "12533",
         "12534",
         "13345",
         "4199",
@@ -1269,10 +1269,10 @@
         "9229": 0,
         "9487": 0,
         "9756": 0,
-        "11584": 0,
         "11646": 0,
         "11834": 0,
         "12514": 0,
+        "12533": 0,
         "12534": 0,
         "13345": 0,
         "CHI": 0,
@@ -1281,7 +1281,7 @@
       }
     },
     {
-      "points": 15.6,
+      "points": 33.1,
       "players": [
         "11566",
         "12185",
@@ -1326,7 +1326,7 @@
         15.6,
         0,
         0,
-        0,
+        17.5,
         0,
         0,
         0
@@ -1343,7 +1343,7 @@
         "8148": 0,
         "8151": 0,
         "8155": 0,
-        "9488": 0,
+        "9488": 17.5,
         "9500": 0,
         "9509": 0,
         "11566": 0,
@@ -1550,6 +1550,52 @@
         4
       ],
       "status_updated": 1796815640308,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797726778715,
+      "settings": null,
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "1401317827809398784",
+      "transaction_id": "1440174128656035840",
+      "adds": {
+        "12533": 7
+      },
+      "drops": null,
+      "consenter_ids": [
+        7
+      ],
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1797726778715,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797726733400,
+      "settings": null,
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "1401317827809398784",
+      "transaction_id": "1440173938595340288",
+      "adds": null,
+      "drops": {
+        "11584": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1797726733400,
       "waiver_budget": []
     },
     {
@@ -1768,7 +1814,7 @@
       "team": "PHI",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -2597,6 +2643,28 @@
       "sportradar_id": "320fc4b7-76c7-43af-bbfd-1a22ba8f78cb",
       "fantasy_data_id": 25868
     },
+    "12533": {
+      "player_id": "12533",
+      "full_name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
+      "age": 25,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "height": "71",
+      "weight": "208",
+      "years_exp": 1,
+      "college": "Arizona",
+      "birth_date": "2001-04-12",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 18811,
+      "sportradar_id": "202b8be6-40d2-49ed-b256-312ac45ec70f",
+      "fantasy_data_id": 26259
+    },
     "12534": {
       "player_id": "12534",
       "full_name": "Kyle Monangai",
@@ -3286,7 +3354,7 @@
       "team": "PHI",
       "age": 29,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -3902,7 +3970,7 @@
       "team": "PHI",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4848,7 +4916,7 @@
       "team": "SEA",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
