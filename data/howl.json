@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:54:20.270Z",
+  "fetched_at": "2026-12-21T18:57:30.986Z",
   "current_week": 15,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -113,21 +113,21 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
-    "last_message_id": "1440538396949745664",
+    "last_message_id": "1440789103883866112",
     "last_author_avatar": "d7f3e061493481b4d3b1581cbf307a7d",
     "last_author_display_name": "DJAY363",
     "last_author_id": "1400900697192439808",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797813627044,
+    "last_message_time": 1797873400234,
     "last_pinned_message_id": null,
     "draft_id": "1400845992303022080",
     "last_read_id": null,
     "previous_league_id": null,
+    "group_id": null,
     "bracket_id": 1438826943783923700,
     "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": 1438826943788118000,
     "loser_bracket_overrides_id": null,
     "roster_positions": [
