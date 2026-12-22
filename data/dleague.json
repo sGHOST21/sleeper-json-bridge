@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T08:54:08.047Z",
+  "fetched_at": "2026-12-22T16:46:14.505Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -10891,7 +10891,7 @@
       "team": "BAL",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "NA",
       "fantasy_positions": [
         "WR"
       ],
