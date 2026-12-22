@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T16:46:15.535Z",
+  "fetched_at": "2026-12-22T21:57:41.352Z",
   "current_week": 16,
   "league": {
     "name": "Brass City League",
@@ -9096,7 +9096,7 @@
       "team": "CIN",
       "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -9250,7 +9250,7 @@
       "team": "WAS",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -10464,7 +10464,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],

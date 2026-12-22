@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T16:46:17.475Z",
+  "fetched_at": "2026-12-22T21:57:42.163Z",
   "current_week": 16,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -3750,7 +3750,7 @@
       "team": "CIN",
       "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -4564,7 +4564,7 @@
       "team": "GB",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
