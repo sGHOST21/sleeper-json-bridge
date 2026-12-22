@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T18:57:29.324Z",
+  "fetched_at": "2026-12-22T01:25:19.284Z",
   "current_week": 15,
   "league": {
     "name": "The D-League",
@@ -2137,7 +2137,7 @@
       }
     },
     {
-      "points": 59.2,
+      "points": 59.44,
       "players": [
         "10235",
         "10236",
@@ -2178,7 +2178,7 @@
         "11665"
       ],
       "starters_points": [
-        0,
+        0.24,
         0,
         18.7,
         6.2,
@@ -2194,7 +2194,7 @@
       ],
       "players_points": {
         "4039": 13.6,
-        "4046": 0,
+        "4046": 0.24,
         "6803": 0,
         "6815": 0,
         "7569": 6.2,
@@ -2215,7 +2215,7 @@
       }
     },
     {
-      "points": 148.74,
+      "points": 149.24,
       "players": [
         "10218",
         "11562",
@@ -2275,7 +2275,7 @@
         17.9,
         2,
         11.5,
-        0,
+        0.5,
         5.5,
         6.5
       ],
@@ -2283,7 +2283,7 @@
         "5840": 11.5,
         "7525": 17.9,
         "7567": 0,
-        "7648": 0,
+        "7648": 0.5,
         "7694": 14,
         "8395": 5.5,
         "9482": 2.8,
@@ -2558,7 +2558,7 @@
       ],
       "players_points": {
         "3161": 0,
-        "3214": 0,
+        "3214": 1.5,
         "4454": 0,
         "4866": 6.6,
         "4943": 16.74,
@@ -2587,7 +2587,7 @@
       }
     },
     {
-      "points": 68.88,
+      "points": 69.88,
       "players": [
         "10927",
         "11620",
@@ -2638,7 +2638,7 @@
       ],
       "starters_points": [
         6.58,
-        0,
+        1,
         9.2,
         3.6,
         12.7,
@@ -2659,7 +2659,7 @@
         "4993": 0,
         "5912": 2,
         "6949": 4.5,
-        "7611": 0,
+        "7611": 1,
         "8122": 2.9,
         "8142": 0,
         "8172": 3.7,
@@ -2683,7 +2683,7 @@
       }
     },
     {
-      "points": 102.08,
+      "points": 103.18,
       "players": [
         "10213",
         "11583",
@@ -2737,7 +2737,7 @@
         6.2,
         7.4,
         11.5,
-        0,
+        1.1,
         22.5,
         15.4,
         2,
@@ -2747,7 +2747,7 @@
         5.5
       ],
       "players_points": {
-        "1466": 0,
+        "1466": 1.1,
         "3294": 28.04,
         "5892": 0,
         "5908": 1.5,
@@ -3161,7 +3161,7 @@
       }
     },
     {
-      "points": 149.5,
+      "points": 149.2,
       "players": [
         "10219",
         "10891",
@@ -3210,7 +3210,7 @@
       "starters_points": [
         30.5,
         28.7,
-        0,
+        -0.3,
         3.1,
         4.9,
         15.5,
@@ -3230,14 +3230,14 @@
         "6786": 3.1,
         "7021": 6.3,
         "7547": 4.9,
-        "8151": 0,
+        "8151": -0.3,
         "8408": 3.3,
         "9221": 28.7,
         "9228": 30.5,
         "9501": 0,
         "10219": 1.5,
         "10891": 6.5,
-        "11292": 0,
+        "11292": 0.4,
         "11564": 0,
         "11604": 15.5,
         "11628": 13.8,
@@ -4543,7 +4543,7 @@
       "team": "HOU",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4741,7 +4741,7 @@
       "team": "PHI",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL"
       ],
@@ -4785,7 +4785,7 @@
       "team": "HOU",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -4919,7 +4919,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -8067,7 +8067,7 @@
       "team": "PHI",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -8574,8 +8574,8 @@
       "position": "K",
       "team": "WAS",
       "age": 23,
-      "status": "Active",
-      "injury_status": null,
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "K"
       ],
@@ -11972,7 +11972,7 @@
       "team": "WAS",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "WR"
       ],
@@ -13096,7 +13096,7 @@
       "team": "NE",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -13118,7 +13118,7 @@
       "team": "HOU",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
