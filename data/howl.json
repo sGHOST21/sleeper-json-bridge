@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T02:20:20.749Z",
+  "fetched_at": "2026-12-23T09:59:25.976Z",
   "current_week": 16,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -56,7 +56,7 @@
       "trade_review_days": 2,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 6
@@ -64,10 +64,6 @@
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
     "company_id": null,
     "league_id": "1400845991007019008",
-    "shard": 949,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -113,7 +109,12 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 949,
+    "sport": "nfl",
     "last_message_id": "1440789103883866112",
+    "draft_id": "1400845992303022080",
     "last_author_avatar": "d7f3e061493481b4d3b1581cbf307a7d",
     "last_author_display_name": "DJAY363",
     "last_author_id": "1400900697192439808",
@@ -122,9 +123,10 @@
     "last_message_text_map": null,
     "last_message_time": 1797873400234,
     "last_pinned_message_id": null,
-    "draft_id": "1400845992303022080",
     "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": 1438826943783923700,
+    "bracket_overrides_id": null,
     "group_id": null,
     "roster_positions": [
       "QB",
@@ -147,8 +149,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438826943783923700,
-    "bracket_overrides_id": null,
     "loser_bracket_id": 1438826943788118000,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -800,7 +800,7 @@
       ],
       "roster_id": 1,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "starters": [
         "3163",
         "9221",
@@ -874,7 +874,7 @@
       ],
       "roster_id": 2,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "starters": [
         "6770",
         "8138",
@@ -1019,7 +1019,7 @@
       ],
       "roster_id": 4,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "starters": [
         "11560",
         "11586",
@@ -1090,7 +1090,7 @@
       ],
       "roster_id": 5,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 3,
       "starters": [
         "12545",
         "6813",
@@ -1233,7 +1233,7 @@
       ],
       "roster_id": 7,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 3,
       "starters": [
         "9228",
         "13345",
@@ -1306,7 +1306,7 @@
       ],
       "roster_id": 8,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "starters": [
         "11566",
         "8151",
@@ -1814,7 +1814,7 @@
       "team": "PHI",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "QB"
       ],
@@ -1924,7 +1924,7 @@
       "team": "WAS",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -1946,7 +1946,7 @@
       "team": "GB",
       "age": 25,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -1968,7 +1968,7 @@
       "team": "TB",
       "age": 24,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2408,7 +2408,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2496,7 +2496,7 @@
       "team": "CLE",
       "age": 23,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2540,7 +2540,7 @@
       "team": "CHI",
       "age": 22,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -2562,7 +2562,7 @@
       "team": "IND",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -2650,7 +2650,7 @@
       "team": "WAS",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -2738,7 +2738,7 @@
       "team": "TEN",
       "age": 21,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -2980,7 +2980,7 @@
       "team": "PIT",
       "age": 35,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "K"
       ],
@@ -3024,7 +3024,7 @@
       "team": "SF",
       "age": 33,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3354,7 +3354,7 @@
       "team": "PHI",
       "age": 29,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3948,7 +3948,7 @@
       "team": "JAX",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "QB"
       ],
@@ -3970,7 +3970,7 @@
       "team": "PHI",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -4036,7 +4036,7 @@
       "team": "DET",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4234,7 +4234,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4256,7 +4256,7 @@
       "team": "ATL",
       "age": 25,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4916,7 +4916,7 @@
       "team": "SEA",
       "age": 25,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
