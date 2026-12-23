@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T21:57:42.163Z",
+  "fetched_at": "2026-12-23T02:20:20.749Z",
   "current_week": 16,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -2826,7 +2826,7 @@
       "team": "WAS",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3046,7 +3046,7 @@
       "team": "WAS",
       "age": 33,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3288,7 +3288,7 @@
       "team": "MIN",
       "age": 32,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -3530,7 +3530,7 @@
       "team": "MIN",
       "age": 29,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],

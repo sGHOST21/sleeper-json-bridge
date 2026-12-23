@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T21:57:40.271Z",
+  "fetched_at": "2026-12-23T02:20:19.120Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -1336,7 +1336,7 @@
         "1466",
         "8134",
         "12506",
-        "13968",
+        "6650",
         "8343",
         "6141",
         "5908",
@@ -2725,7 +2725,7 @@
         "1466",
         "8134",
         "12506",
-        "13968",
+        "6650",
         "8343",
         "6141",
         "5908",
@@ -4501,7 +4501,7 @@
       "team": "LAR",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -7408,7 +7408,7 @@
       "team": "WAS",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -8334,7 +8334,7 @@
       "team": "WAS",
       "age": 33,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -8664,7 +8664,7 @@
       "team": "LAR",
       "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL"
       ],
@@ -8929,7 +8929,7 @@
       "team": "CIN",
       "age": 31,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -8973,7 +8973,7 @@
       "team": "MIN",
       "age": 32,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -9546,7 +9546,7 @@
       "team": "MIN",
       "age": 29,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
