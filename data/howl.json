@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T17:17:21.889Z",
+  "fetched_at": "2026-12-23T21:58:56.345Z",
   "current_week": 16,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -516,7 +516,7 @@
         "11632",
         "12501",
         "5844",
-        "8134",
+        "4983",
         "4943",
         "2747",
         "SEA"
@@ -1027,7 +1027,7 @@
         "11632",
         "12501",
         "5844",
-        "8134",
+        "4983",
         "4943",
         "2747",
         "SEA"
@@ -1813,8 +1813,8 @@
       "position": "QB",
       "team": "PHI",
       "age": 26,
-      "status": "Active",
-      "injury_status": "Doubtful",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "QB"
       ],
@@ -1968,7 +1968,7 @@
       "team": "TB",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "RB"
       ],
@@ -2364,7 +2364,7 @@
       "team": "JAX",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2540,7 +2540,7 @@
       "team": "CHI",
       "age": 22,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -3353,8 +3353,8 @@
       "position": "RB",
       "team": "PHI",
       "age": 29,
-      "status": "Active",
-      "injury_status": "Questionable",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "RB"
       ],
@@ -4058,7 +4058,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4190,7 +4190,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -4233,8 +4233,8 @@
       "position": "TE",
       "team": "DAL",
       "age": 27,
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "TE"
       ],
