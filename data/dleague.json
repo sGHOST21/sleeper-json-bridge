@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T02:38:41.239Z",
+  "fetched_at": "2026-12-24T10:23:32.982Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -67,6 +67,10 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 169,
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -124,27 +128,18 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 169,
-    "sport": "nfl",
-    "last_message_id": "1441471401398632448",
+    "last_message_id": "1441677675314831360",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798036072638,
+    "last_message_time": 1798085252173,
     "last_pinned_message_id": null,
     "draft_id": "1398261761102098432",
     "last_read_id": null,
     "previous_league_id": "1222634114906075136",
-    "bracket_id": 1438817135655686100,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438817135659880400,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -170,6 +165,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438817135655686100,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438817135659880400,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
   "users": [
@@ -651,6 +651,7 @@
       "owner_id": "716111666881851392",
       "player_map": null,
       "players": [
+        "10923",
         "11439",
         "11626",
         "11637",
@@ -678,7 +679,9 @@
         "9494",
         "9502"
       ],
-      "reserve": null,
+      "reserve": [
+        "5843"
+      ],
       "roster_id": 1,
       "settings": {
         "division": 1,
@@ -698,7 +701,7 @@
       "starters": [
         "1166",
         "12490",
-        "11439",
+        "9225",
         "13338",
         "9502",
         "12493",
@@ -706,7 +709,7 @@
         "13294",
         "6083",
         "11667",
-        "5843",
+        "10923",
         "11685",
         "8267"
       ],
@@ -1254,9 +1257,9 @@
         "12489",
         "13279",
         "11620",
-        "4993",
+        "12502",
         "12514",
-        "12469",
+        "9487",
         "3451",
         "5912",
         "13379",
@@ -1957,6 +1960,7 @@
     {
       "points": 0,
       "players": [
+        "10923",
         "11439",
         "11626",
         "11637",
@@ -1990,7 +1994,7 @@
       "starters": [
         "1166",
         "12490",
-        "11439",
+        "9225",
         "13338",
         "9502",
         "12493",
@@ -1998,7 +2002,7 @@
         "13294",
         "6083",
         "11667",
-        "5843",
+        "10923",
         "11685",
         "8267"
       ],
@@ -2027,6 +2031,7 @@
         "9225": 0,
         "9494": 0,
         "9502": 0,
+        "10923": 0,
         "11439": 0,
         "11626": 0,
         "11637": 0,
@@ -2627,9 +2632,9 @@
         "12489",
         "13279",
         "11620",
-        "4993",
+        "12502",
         "12514",
-        "12469",
+        "9487",
         "3451",
         "5912",
         "13379",
@@ -4415,6 +4420,29 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798085252136,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "716111666881851392",
+      "transaction_id": "1441677675159621632",
+      "adds": {
+        "10923": 1
+      },
+      "drops": null,
+      "consenter_ids": [
+        1
+      ],
+      "roster_ids": [
+        1
+      ],
+      "status_updated": 1798085252136,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798036072599,
       "settings": null,
       "leg": 16,
@@ -4794,6 +4822,28 @@
       "rotowire_id": 16758,
       "sportradar_id": "cd7de1ce-ad93-4bb6-8b70-c79194a7373e",
       "fantasy_data_id": 24253
+    },
+    "10923": {
+      "player_id": "10923",
+      "full_name": "Dorian Williams",
+      "position": "LB",
+      "team": "BUF",
+      "age": 25,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "LB"
+      ],
+      "height": "73",
+      "weight": "228",
+      "years_exp": 3,
+      "college": "Tulane",
+      "birth_date": "2001-06-28",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 16951,
+      "sportradar_id": "2d51bf60-ea75-4142-a00a-8b152a91e59f",
+      "fantasy_data_id": 24261
     },
     "10927": {
       "player_id": "10927",
