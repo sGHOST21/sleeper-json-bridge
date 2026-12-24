@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T10:23:32.982Z",
+  "fetched_at": "2026-12-24T17:44:29.765Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -70,7 +70,6 @@
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
-    "shard": 169,
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -128,18 +127,24 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1441677675314831360",
+    "last_message_id": "1441818427378380800",
+    "shard": 169,
+    "draft_id": "1398261761102098432",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798085252173,
+    "last_message_time": 1798118810080,
     "last_pinned_message_id": null,
-    "draft_id": "1398261761102098432",
     "last_read_id": null,
     "previous_league_id": "1222634114906075136",
+    "bracket_id": 1438817135655686100,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438817135659880400,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -165,11 +170,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438817135655686100,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438817135659880400,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
   "users": [
@@ -1300,6 +1300,7 @@
         "13968",
         "1466",
         "3294",
+        "5847",
         "5892",
         "5908",
         "6141",
@@ -1307,7 +1308,6 @@
         "8134",
         "8137",
         "8183",
-        "8343",
         "9229",
         "9997"
       ],
@@ -1331,7 +1331,7 @@
         "wins": 11
       },
       "starters": [
-        "8183",
+        "3294",
         "12512",
         "12787",
         "9997",
@@ -1340,7 +1340,7 @@
         "8134",
         "12506",
         "6650",
-        "8343",
+        "5847",
         "6141",
         "5908",
         "11727"
@@ -2707,6 +2707,7 @@
         "13968",
         "1466",
         "3294",
+        "5847",
         "5892",
         "5908",
         "6141",
@@ -2714,7 +2715,6 @@
         "8134",
         "8137",
         "8183",
-        "8343",
         "9229",
         "9997"
       ],
@@ -2722,7 +2722,7 @@
       "custom_points": null,
       "matchup_id": 2,
       "starters": [
-        "8183",
+        "3294",
         "12512",
         "12787",
         "9997",
@@ -2731,7 +2731,7 @@
         "8134",
         "12506",
         "6650",
-        "8343",
+        "5847",
         "6141",
         "5908",
         "11727"
@@ -2754,6 +2754,7 @@
       "players_points": {
         "1466": 0,
         "3294": 0,
+        "5847": 0,
         "5892": 0,
         "5908": 0,
         "6141": 0,
@@ -2761,7 +2762,6 @@
         "8134": 0,
         "8137": 0,
         "8183": 0,
-        "8343": 0,
         "9229": 0,
         "9997": 0,
         "10213": 0,
@@ -4414,6 +4414,31 @@
         4
       ],
       "status_updated": 1797410894187,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798118810043,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "728665102038966272",
+      "transaction_id": "1441818427227406336",
+      "adds": {
+        "5847": 9
+      },
+      "drops": {
+        "8343": 9
+      },
+      "consenter_ids": [
+        9
+      ],
+      "roster_ids": [
+        9
+      ],
+      "status_updated": 1798118810043,
       "waiver_budget": []
     },
     {
@@ -8772,7 +8797,7 @@
       "team": "DEN",
       "age": 33,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "LB"
       ],
@@ -9954,6 +9979,28 @@
       "rotowire_id": 13424,
       "sportradar_id": "754faf0f-40f7-45f0-b23b-6ce990ecaf26",
       "fantasy_data_id": 20875
+    },
+    "5847": {
+      "player_id": "5847",
+      "full_name": "Dexter Lawrence II",
+      "position": "DT",
+      "team": "CIN",
+      "age": 29,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "DL"
+      ],
+      "height": "77",
+      "weight": "350",
+      "years_exp": 7,
+      "college": "Clemson",
+      "birth_date": "1997-11-12",
+      "espn_id": 4035483,
+      "yahoo_id": 31849,
+      "rotowire_id": 13568,
+      "sportradar_id": "31bd7a4c-8eaf-4ea3-871c-b44420c804f8",
+      "fantasy_data_id": 20852
     },
     "5850": {
       "player_id": "5850",
