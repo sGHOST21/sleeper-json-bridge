@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T21:58:56.345Z",
+  "fetched_at": "2026-12-24T02:38:43.451Z",
   "current_week": 16,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -64,6 +64,11 @@
     "avatar": "3a2a8f32f6fec7c6b6663d1495cf1168",
     "company_id": null,
     "league_id": "1400845991007019008",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 949,
+    "last_message_id": "1441633435289403392",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -109,25 +114,17 @@
       "pts_allow_7_13": 4,
       "st_ff": 1
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 949,
-    "sport": "nfl",
-    "last_message_id": "1440789103883866112",
-    "draft_id": "1400845992303022080",
-    "last_author_avatar": "d7f3e061493481b4d3b1581cbf307a7d",
-    "last_author_display_name": "DJAY363",
-    "last_author_id": "1400900697192439808",
-    "last_author_is_bot": false,
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797873400234,
+    "last_message_time": 1798074704529,
+    "draft_id": "1400845992303022080",
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1438826943783923700,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -149,6 +146,9 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438826943783923700,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": 1438826943788118000,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -282,6 +282,7 @@
       "owner_id": "737708656518385664",
       "player_map": null,
       "players": [
+        "11576",
         "12469",
         "12474",
         "12492",
@@ -290,7 +291,6 @@
         "13287",
         "3163",
         "4217",
-        "4866",
         "7523",
         "7525",
         "7547",
@@ -324,7 +324,7 @@
       "starters": [
         "3163",
         "9221",
-        "9753",
+        "9506",
         "9997",
         "12492",
         "4217",
@@ -777,6 +777,7 @@
     {
       "points": 0,
       "players": [
+        "11576",
         "12469",
         "12474",
         "12492",
@@ -785,7 +786,6 @@
         "13287",
         "3163",
         "4217",
-        "4866",
         "7523",
         "7525",
         "7547",
@@ -804,7 +804,7 @@
       "starters": [
         "3163",
         "9221",
-        "9753",
+        "9506",
         "9997",
         "12492",
         "4217",
@@ -828,7 +828,6 @@
       "players_points": {
         "3163": 0,
         "4217": 0,
-        "4866": 0,
         "7523": 0,
         "7525": 0,
         "7547": 0,
@@ -839,6 +838,7 @@
         "9506": 0,
         "9753": 0,
         "9997": 0,
+        "11576": 0,
         "12469": 0,
         "12474": 0,
         "12492": 0,
@@ -1672,6 +1672,31 @@
       ],
       "status_updated": 1797511986991,
       "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798074704498,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "737708656518385664",
+      "transaction_id": "1441633435159363584",
+      "adds": {
+        "11576": 1
+      },
+      "consenter_ids": [
+        1
+      ],
+      "drops": {
+        "4866": 1
+      },
+      "roster_ids": [
+        1
+      ],
+      "status_updated": 1798074704498,
+      "waiver_budget": []
     }
   ],
   "player_map": {
@@ -1939,6 +1964,28 @@
       "sportradar_id": "bab8c65a-9fff-410d-8e34-dc2f636d890e",
       "fantasy_data_id": 23235
     },
+    "11576": {
+      "player_id": "11576",
+      "full_name": "Braelon Allen",
+      "position": "RB",
+      "team": "NYJ",
+      "age": 22,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "height": "73",
+      "weight": "235",
+      "years_exp": 2,
+      "college": "Wisconsin",
+      "birth_date": "2004-01-20",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 17702,
+      "sportradar_id": "d7f72deb-c1e2-47a2-b651-887f0e33dc44",
+      "fantasy_data_id": 24934
+    },
     "11581": {
       "player_id": "11581",
       "full_name": "MarShawn Lloyd",
@@ -2012,7 +2059,7 @@
       "team": "LV",
       "age": 24,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -2760,7 +2807,7 @@
       "team": "NO",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -2804,7 +2851,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3000,7 +3047,7 @@
       "full_name": "Davante Adams",
       "position": "WR",
       "team": "LAR",
-      "age": 33,
+      "age": 34,
       "status": "Inactive",
       "injury_status": "IR",
       "fantasy_positions": [
@@ -3530,7 +3577,7 @@
       "team": "MIN",
       "age": 29,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -4168,7 +4215,7 @@
       "team": "PIT",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],

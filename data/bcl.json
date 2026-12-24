@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T21:58:55.535Z",
+  "fetched_at": "2026-12-24T02:38:42.474Z",
   "current_week": 16,
   "league": {
     "name": "Brass City League",
@@ -649,10 +649,10 @@
         "5850",
         "4034",
         "9488",
-        "7525",
+        "8146",
         "1466",
         "9509",
-        "8146",
+        "7525",
         "3451",
         "8280",
         "6807",
@@ -1750,10 +1750,10 @@
         "5850",
         "4034",
         "9488",
-        "7525",
+        "8146",
         "1466",
         "9509",
-        "8146",
+        "7525",
         "3451",
         "8280",
         "6807",
@@ -4524,7 +4524,7 @@
       "team": "LV",
       "age": 24,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4986,7 +4986,7 @@
       "team": "CLE",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL"
       ],
@@ -5471,7 +5471,7 @@
       "team": "LV",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -6661,7 +6661,7 @@
       "team": "NO",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -6859,7 +6859,7 @@
       "team": "CLE",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -7168,7 +7168,7 @@
       "team": "NYJ",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -7696,7 +7696,7 @@
       "full_name": "Davante Adams",
       "position": "WR",
       "team": "LAR",
-      "age": 33,
+      "age": 34,
       "status": "Inactive",
       "injury_status": "IR",
       "fantasy_positions": [
@@ -8756,7 +8756,7 @@
       "team": "MIN",
       "age": 29,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -9682,7 +9682,7 @@
       "team": "LV",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DB",
         "LB"
@@ -10036,7 +10036,7 @@
       "team": "PIT",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -10941,7 +10941,7 @@
       "team": "BAL",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DB"
       ],
@@ -10963,7 +10963,7 @@
       "team": "CIN",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL",
         "LB"
@@ -11272,7 +11272,7 @@
       "team": "LV",
       "age": 25,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
