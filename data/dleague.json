@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T10:32:38.951Z",
+  "fetched_at": "2026-12-25T17:45:44.884Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -67,11 +67,11 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
-    "shard": 169,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
-    "last_message_id": "1441991786267447296",
+    "season_type": "regular",
+    "season": "2026",
+    "last_message_id": "1442203909077635072",
+    "shard": 169,
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -129,17 +129,21 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
+    "draft_id": "1398261761102098432",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798160142059,
+    "last_message_time": 1798210716078,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1398261761102098432",
     "previous_league_id": "1222634114906075136",
+    "bracket_id": 1438817135655686100,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438817135659880400,
     "roster_positions": [
       "QB",
       "RB",
@@ -165,10 +169,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438817135655686100,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438817135659880400,
     "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
@@ -921,7 +921,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 10,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 7
       },
       "starters": [
@@ -1002,7 +1002,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 13,
+        "waiver_position": 12,
         "wins": 3
       },
       "starters": [
@@ -1082,7 +1082,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 63,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 10
       },
       "starters": [
@@ -1126,6 +1126,7 @@
         "13274",
         "13346",
         "13371",
+        "13394",
         "13545",
         "3214",
         "4454",
@@ -1163,7 +1164,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 48,
-        "waiver_position": 5,
+        "waiver_position": 14,
         "wins": 4
       },
       "starters": [
@@ -1246,18 +1247,18 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 65,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 5
       },
       "starters": [
         "3163",
         "7611",
         "12489",
-        "13279",
+        "9487",
         "11620",
         "12502",
         "12514",
-        "9487",
+        "13279",
         "3451",
         "5912",
         "13379",
@@ -1295,9 +1296,9 @@
         "13272",
         "13402",
         "13417",
-        "13968",
         "1466",
         "3294",
+        "4018",
         "5847",
         "5892",
         "5908",
@@ -1325,7 +1326,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 61,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 11
       },
       "starters": [
@@ -1333,9 +1334,9 @@
         "12512",
         "12787",
         "9997",
-        "8137",
-        "1466",
         "8134",
+        "1466",
+        "8137",
         "12506",
         "6650",
         "5847",
@@ -1407,7 +1408,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 84,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 10
       },
       "starters": [
@@ -1488,7 +1489,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 60,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 6
       },
       "starters": [
@@ -1568,7 +1569,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 66,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 12
       },
       "starters": [
@@ -1650,7 +1651,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 90,
-        "waiver_position": 14,
+        "waiver_position": 13,
         "wins": 9
       },
       "starters": [
@@ -2504,6 +2505,7 @@
         "13274",
         "13346",
         "13371",
+        "13394",
         "13545",
         "3214",
         "4454",
@@ -2582,6 +2584,7 @@
         "13274": 0,
         "13346": 0,
         "13371": 0,
+        "13394": 0,
         "13545": 0
       }
     },
@@ -2624,11 +2627,11 @@
         "3163",
         "7611",
         "12489",
-        "13279",
+        "9487",
         "11620",
         "12502",
         "12514",
-        "9487",
+        "13279",
         "3451",
         "5912",
         "13379",
@@ -2698,9 +2701,9 @@
         "13272",
         "13402",
         "13417",
-        "13968",
         "1466",
         "3294",
+        "4018",
         "5847",
         "5892",
         "5908",
@@ -2720,9 +2723,9 @@
         "12512",
         "12787",
         "9997",
-        "8137",
-        "1466",
         "8134",
+        "1466",
+        "8137",
         "12506",
         "6650",
         "5847",
@@ -2748,6 +2751,7 @@
       "players_points": {
         "1466": 0,
         "3294": 0,
+        "4018": 0,
         "5847": 0,
         "5892": 0,
         "5908": 0,
@@ -2771,8 +2775,7 @@
         "12787": 0,
         "13272": 0,
         "13402": 0,
-        "13417": 0,
-        "13968": 0
+        "13417": 0
       }
     },
     {
@@ -4414,6 +4417,31 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798210716045,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "728665102038966272",
+      "transaction_id": "1442203908939206656",
+      "adds": {
+        "4018": 9
+      },
+      "consenter_ids": [
+        9
+      ],
+      "drops": {
+        "13968": 9
+      },
+      "roster_ids": [
+        9
+      ],
+      "status_updated": 1798210716045,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798160142024,
       "settings": null,
       "leg": 16,
@@ -4431,6 +4459,34 @@
         4
       ],
       "status_updated": 1798160142024,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "waiver",
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "created": 1798143804919,
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 0
+      },
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "726920245125664768",
+      "transaction_id": "1441923263331586048",
+      "adds": {
+        "13394": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "drops": null,
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1798205581731,
       "waiver_budget": []
     },
     {
@@ -6703,7 +6759,7 @@
       "team": "GB",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
@@ -9184,6 +9240,28 @@
       "rotowire_id": 11712,
       "sportradar_id": "eec5265c-7731-4bb6-8af2-4f98a67f9ab7",
       "fantasy_data_id": 18857
+    },
+    "4018": {
+      "player_id": "4018",
+      "full_name": "Joe Mixon",
+      "position": "RB",
+      "team": "SEA",
+      "age": 30,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "height": "73",
+      "weight": "224",
+      "years_exp": 9,
+      "college": "Oklahoma",
+      "birth_date": "1996-07-24",
+      "espn_id": 3116385,
+      "yahoo_id": 30161,
+      "rotowire_id": 11707,
+      "sportradar_id": "7797f36e-87e8-4282-b6d2-bdb1774fc3b3",
+      "fantasy_data_id": 18858
     },
     "4034": {
       "player_id": "4034",
