@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T16:24:54.511Z",
+  "fetched_at": "2026-12-26T20:53:46.218Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -11641,7 +11641,7 @@
       "team": "PIT",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "TE"
       ],
@@ -12966,7 +12966,7 @@
       "team": "CIN",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "RB"
       ],
