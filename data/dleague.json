@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T09:58:43.991Z",
+  "fetched_at": "2026-12-26T16:24:54.511Z",
   "current_week": 16,
   "league": {
     "name": "The D-League",
@@ -67,11 +67,10 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "last_message_id": "1442203909077635072",
     "shard": 169,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -129,21 +128,18 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "draft_id": "1398261761102098432",
+    "last_message_id": "1442577274095308800",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798210716078,
+    "last_message_time": 1798299733235,
     "last_pinned_message_id": null,
+    "draft_id": "1398261761102098432",
     "last_read_id": null,
     "previous_league_id": "1222634114906075136",
-    "bracket_id": 1438817135655686100,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438817135659880400,
     "roster_positions": [
       "QB",
       "RB",
@@ -169,6 +165,10 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438817135655686100,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438817135659880400,
     "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
@@ -899,6 +899,7 @@
         "7567",
         "7648",
         "7694",
+        "8136",
         "8395",
         "9482",
         "9484"
@@ -1444,7 +1445,6 @@
       "players": [
         "10226",
         "10892",
-        "11577",
         "11579",
         "11589",
         "12520",
@@ -1454,6 +1454,7 @@
         "13424",
         "4034",
         "4147",
+        "4177",
         "4195",
         "4663",
         "5022",
@@ -1466,7 +1467,7 @@
         "6770",
         "6819",
         "7553",
-        "8135",
+        "8119",
         "8205",
         "8339",
         "9758"
@@ -1496,7 +1497,7 @@
         "6770",
         "4034",
         "12527",
-        "6427",
+        "8119",
         "12520",
         "7553",
         "11579",
@@ -2245,6 +2246,7 @@
         "7567",
         "7648",
         "7694",
+        "8136",
         "8395",
         "9482",
         "9484"
@@ -2288,6 +2290,7 @@
         "7567": 0,
         "7648": 0,
         "7694": 0,
+        "8136": 0,
         "8395": 0,
         "9482": 0,
         "9484": 0,
@@ -2889,6 +2892,7 @@
         "13424",
         "4034",
         "4147",
+        "4177",
         "4195",
         "4663",
         "5022",
@@ -2901,7 +2905,7 @@
         "6770",
         "6819",
         "7553",
-        "8135",
+        "8119",
         "8205",
         "8339",
         "9758"
@@ -2913,7 +2917,7 @@
         "6770",
         "4034",
         "12527",
-        "6427",
+        "8119",
         "12520",
         "7553",
         "11579",
@@ -2942,6 +2946,7 @@
       "players_points": {
         "4034": 0,
         "4147": 0,
+        "4177": 0,
         "4195": 9,
         "4663": 0,
         "5022": 5.4,
@@ -2954,7 +2959,7 @@
         "6770": 0,
         "6819": 0,
         "7553": 0,
-        "8135": 0,
+        "8119": 0,
         "8205": 0,
         "8339": 0,
         "9758": 14.06,
@@ -4417,6 +4422,79 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798299733206,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "733463671744880640",
+      "transaction_id": "1442577273973637120",
+      "adds": {
+        "4177": 11
+      },
+      "drops": {
+        "8135": 11
+      },
+      "consenter_ids": [
+        11
+      ],
+      "roster_ids": [
+        11
+      ],
+      "status_updated": 1798299733206,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798299660242,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "733463671744880640",
+      "transaction_id": "1442576967940444160",
+      "adds": {
+        "8119": 11
+      },
+      "drops": {
+        "11577": 11
+      },
+      "consenter_ids": [
+        11
+      ],
+      "roster_ids": [
+        11
+      ],
+      "status_updated": 1798299660242,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798298084183,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "703353523932336128",
+      "transaction_id": "1442570357465694208",
+      "adds": {
+        "8136": 4
+      },
+      "drops": null,
+      "consenter_ids": [
+        4
+      ],
+      "roster_ids": [
+        4
+      ],
+      "status_updated": 1798298084183,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798210716045,
       "settings": null,
       "leg": 16,
@@ -4426,12 +4504,12 @@
       "adds": {
         "4018": 9
       },
-      "consenter_ids": [
-        9
-      ],
       "drops": {
         "13968": 9
       },
+      "consenter_ids": [
+        9
+      ],
       "roster_ids": [
         9
       ],
@@ -4449,12 +4527,12 @@
       "creator": "703353523932336128",
       "transaction_id": "1441991786116427776",
       "adds": null,
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "11588": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -4479,10 +4557,10 @@
       "adds": {
         "13394": 7
       },
+      "drops": null,
       "consenter_ids": [
         7
       ],
-      "drops": null,
       "roster_ids": [
         7
       ],
@@ -4500,12 +4578,12 @@
       "creator": "726920245125664768",
       "transaction_id": "1441923208805646336",
       "adds": null,
-      "consenter_ids": [
-        7
-      ],
       "drops": {
         "5854": 7
       },
+      "consenter_ids": [
+        7
+      ],
       "roster_ids": [
         7
       ],
@@ -4525,12 +4603,12 @@
       "adds": {
         "12511": 7
       },
-      "consenter_ids": [
-        7
-      ],
       "drops": {
         "3161": 7
       },
+      "consenter_ids": [
+        7
+      ],
       "roster_ids": [
         7
       ],
@@ -4550,12 +4628,12 @@
       "adds": {
         "5847": 9
       },
-      "consenter_ids": [
-        9
-      ],
       "drops": {
         "8343": 9
       },
+      "consenter_ids": [
+        9
+      ],
       "roster_ids": [
         9
       ],
@@ -4575,10 +4653,10 @@
       "adds": {
         "10923": 1
       },
+      "drops": null,
       "consenter_ids": [
         1
       ],
-      "drops": null,
       "roster_ids": [
         1
       ],
@@ -4598,12 +4676,12 @@
       "adds": {
         "13353": 13
       },
-      "consenter_ids": [
-        13
-      ],
       "drops": {
         "13394": 13
       },
+      "consenter_ids": [
+        13
+      ],
       "roster_ids": [
         13
       ],
@@ -4623,12 +4701,12 @@
       "adds": {
         "12543": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "12497": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -9505,6 +9583,28 @@
       "rotowire_id": 11698,
       "sportradar_id": "e601812f-ce24-4e99-bee0-e33c1e9014e4",
       "fantasy_data_id": 18993
+    },
+    "4177": {
+      "player_id": "4177",
+      "full_name": "Mack Hollins",
+      "position": "WR",
+      "team": "NE",
+      "age": 33,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "WR"
+      ],
+      "height": "76",
+      "weight": "221",
+      "years_exp": 9,
+      "college": "North Carolina",
+      "birth_date": "1993-09-16",
+      "espn_id": 2991662,
+      "yahoo_id": 30231,
+      "rotowire_id": 11861,
+      "sportradar_id": "93cb5790-1012-4c42-bccb-5748c27ba7d6",
+      "fantasy_data_id": 19023
     },
     "4195": {
       "player_id": "4195",
