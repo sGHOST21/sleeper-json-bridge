@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T09:36:22.902Z",
+  "fetched_at": "2026-12-29T18:01:01.697Z",
   "current_week": 17,
   "league": {
     "name": "Brass City League",
@@ -68,7 +68,6 @@
     },
     "avatar": "71eb884a69970234d6aab2bcc692e78f",
     "company_id": null,
-    "league_id": "1387554218847502336",
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -128,20 +127,26 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "shard": 134,
     "sport": "nfl",
-    "last_message_id": "1442999800260755456",
+    "league_id": "1387554218847502336",
+    "last_message_id": "1443653042841845760",
+    "shard": 134,
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798400471323,
+    "last_message_time": 1798556216492,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1387554218864291840",
+    "last_read_id": null,
     "previous_league_id": "1222634893318561792",
+    "bracket_id": 1438815682723610600,
+    "bracket_overrides_id": 1438923891929022500,
+    "group_id": null,
+    "loser_bracket_id": 1438815682727805000,
+    "loser_bracket_overrides_id": 1438923891983528000,
     "roster_positions": [
       "QB",
       "RB",
@@ -168,11 +173,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438815682723610600,
-    "bracket_overrides_id": 1438923891929022500,
-    "group_id": null,
-    "loser_bracket_id": 1438815682727805000,
-    "loser_bracket_overrides_id": 1438923891983528000,
     "total_rosters": 12
   },
   "users": [
@@ -600,7 +600,6 @@
         "10905",
         "11559",
         "11663",
-        "12542",
         "12574",
         "13305",
         "13330",
@@ -1717,7 +1716,6 @@
         "10905",
         "11559",
         "11663",
-        "12542",
         "12574",
         "13305",
         "13330",
@@ -1797,7 +1795,6 @@
         "10905": 0,
         "11559": 0,
         "11663": 0,
-        "12542": 0,
         "12574": 0,
         "13305": 0,
         "13330": 0
@@ -3401,6 +3398,29 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798556216466,
+      "settings": null,
+      "leg": 16,
+      "draft_picks": [],
+      "creator": "1226245792746971136",
+      "transaction_id": "1443653042737008640",
+      "adds": null,
+      "consenter_ids": [
+        3
+      ],
+      "drops": {
+        "12542": 3
+      },
+      "roster_ids": [
+        3
+      ],
+      "status_updated": 1798556216466,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798400471289,
       "settings": null,
       "leg": 16,
@@ -3410,12 +3430,12 @@
       "adds": {
         "8266": 8
       },
-      "drops": {
-        "11760": 8
-      },
       "consenter_ids": [
         8
       ],
+      "drops": {
+        "11760": 8
+      },
       "roster_ids": [
         8
       ],
@@ -3435,12 +3455,12 @@
       "adds": {
         "8111": 2
       },
-      "drops": {
-        "9479": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "9479": 2
+      },
       "roster_ids": [
         2
       ],
@@ -3460,12 +3480,12 @@
       "adds": {
         "6214": 10
       },
-      "drops": {
-        "2617": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "2617": 10
+      },
       "roster_ids": [
         10
       ],
@@ -3485,12 +3505,12 @@
       "adds": {
         "11663": 3
       },
-      "drops": {
-        "10914": 3
-      },
       "consenter_ids": [
         3
       ],
+      "drops": {
+        "10914": 3
+      },
       "roster_ids": [
         3
       ],
@@ -3510,12 +3530,12 @@
       "adds": {
         "13297": 2
       },
-      "drops": {
-        "11577": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "11577": 2
+      },
       "roster_ids": [
         2
       ],
@@ -3535,12 +3555,12 @@
       "adds": {
         "4144": 5
       },
-      "drops": {
-        "8111": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "8111": 5
+      },
       "roster_ids": [
         5
       ],
