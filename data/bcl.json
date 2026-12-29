@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T18:01:01.697Z",
+  "fetched_at": "2026-12-29T23:38:26.052Z",
   "current_week": 17,
   "league": {
     "name": "Brass City League",
@@ -648,14 +648,14 @@
         "5850",
         "4034",
         "9488",
-        "7525",
+        "2216",
         "1466",
-        "4993",
+        "9509",
         "8146",
         "3451",
         "8280",
-        "11663",
-        "10905",
+        "6807",
+        "6788",
         "7640"
       ],
       "taxi": [
@@ -1754,7 +1754,7 @@
         "3451",
         "8280",
         "6807",
-        "10905",
+        "6788",
         "7640"
       ],
       "starters_points": [
@@ -4062,7 +4062,7 @@
       "team": "NYG",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "QB"
       ],
@@ -4414,7 +4414,7 @@
       "team": "KC",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -7479,7 +7479,7 @@
       "team": "WAS",
       "age": 33,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],

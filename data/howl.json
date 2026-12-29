@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T18:01:02.644Z",
+  "fetched_at": "2026-12-29T23:38:26.985Z",
   "current_week": 17,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -1921,7 +1921,7 @@
       "team": "NYG",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "QB"
       ],
@@ -2097,7 +2097,7 @@
       "team": "KC",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -3043,7 +3043,7 @@
       "team": "WAS",
       "age": 33,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
