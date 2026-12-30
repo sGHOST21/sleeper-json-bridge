@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T15:10:16.497Z",
+  "fetched_at": "2026-12-30T21:23:52.851Z",
   "current_week": 17,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -511,7 +511,7 @@
       "starters": [
         "11560",
         "11586",
-        "7611",
+        "12489",
         "11632",
         "12501",
         "5844",
@@ -1020,7 +1020,7 @@
       "starters": [
         "11560",
         "11586",
-        "7611",
+        "12489",
         "11632",
         "12501",
         "5844",
@@ -2713,7 +2713,7 @@
       "team": "NO",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "fantasy_positions": [
         "QB"
       ],
@@ -4033,7 +4033,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4165,7 +4165,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -4825,7 +4825,7 @@
       "team": "ATL",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],

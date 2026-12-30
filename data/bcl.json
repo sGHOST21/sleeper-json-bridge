@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T15:10:15.544Z",
+  "fetched_at": "2026-12-30T21:23:51.907Z",
   "current_week": 17,
   "league": {
     "name": "Brass City League",
@@ -648,7 +648,7 @@
         "5850",
         "4034",
         "9488",
-        "2216",
+        "7525",
         "1466",
         "9509",
         "8146",
@@ -1747,7 +1747,7 @@
         "5850",
         "4034",
         "9488",
-        "2216",
+        "7525",
         "1466",
         "9509",
         "8146",
@@ -3772,7 +3772,7 @@
       "team": "JAX",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -4963,7 +4963,7 @@
       "team": "CLE",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DL"
       ],
@@ -6241,7 +6241,7 @@
       "team": "NO",
       "age": 27,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "fantasy_positions": [
         "QB"
       ],
@@ -6946,7 +6946,7 @@
       "team": "CHI",
       "age": 23,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -7146,7 +7146,7 @@
       "team": "CHI",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "DB"
       ],
@@ -7234,8 +7234,8 @@
       "position": "LB",
       "team": "TB",
       "age": 21,
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "fantasy_positions": [
         "LB"
       ],
@@ -8138,7 +8138,7 @@
       "team": "CIN",
       "age": 31,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -9153,7 +9153,7 @@
       "team": "CLE",
       "age": 30,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "LB"
       ],
@@ -9395,7 +9395,7 @@
       "team": "WAS",
       "age": 28,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "WR"
       ],
@@ -9770,7 +9770,7 @@
       "team": "ATL",
       "age": 26,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -9924,7 +9924,7 @@
       "team": "NE",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -10829,7 +10829,7 @@
       "team": "BAL",
       "age": 25,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "DB"
       ],
@@ -11424,7 +11424,7 @@
       "team": "ATL",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
