@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T10:55:20.461Z",
+  "fetched_at": "2026-12-31T18:45:14.807Z",
   "current_week": 17,
   "league": {
     "name": "The D-League",
@@ -4615,12 +4615,12 @@
       "adds": {
         "6214": 8
       },
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "13379": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -10916,7 +10916,7 @@
       "team": "WAS",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
@@ -12085,7 +12085,7 @@
       "team": "WAS",
       "age": 26,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "WR"
       ],
