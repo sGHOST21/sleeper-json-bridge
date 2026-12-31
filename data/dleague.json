@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:42:25.185Z",
+  "fetched_at": "2026-12-31T10:55:20.461Z",
   "current_week": 17,
   "league": {
     "name": "The D-League",
@@ -4615,12 +4615,12 @@
       "adds": {
         "6214": 8
       },
-      "drops": {
-        "13379": 8
-      },
       "consenter_ids": [
         8
       ],
+      "drops": {
+        "13379": 8
+      },
       "roster_ids": [
         8
       ],
