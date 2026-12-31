@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T21:23:52.851Z",
+  "fetched_at": "2026-12-31T02:42:27.003Z",
   "current_week": 17,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -392,7 +392,7 @@
         "12527",
         "1166",
         "11786",
-        "HOU"
+        "PIT"
       ],
       "taxi": null
     },
@@ -511,7 +511,7 @@
       "starters": [
         "11560",
         "11586",
-        "12489",
+        "7611",
         "11632",
         "12501",
         "5844",
@@ -882,7 +882,7 @@
         "12527",
         "1166",
         "11786",
-        "HOU"
+        "PIT"
       ],
       "starters_points": [
         0,
@@ -1020,7 +1020,7 @@
       "starters": [
         "11560",
         "11586",
-        "12489",
+        "7611",
         "11632",
         "12501",
         "5844",
@@ -1767,7 +1767,7 @@
       "team": "SEA",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2427,7 +2427,7 @@
       "team": "MIA",
       "age": 22,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "RB"
       ],
@@ -2712,7 +2712,7 @@
       "position": "QB",
       "team": "NO",
       "age": 27,
-      "status": "Active",
+      "status": "Inactive",
       "injury_status": "IR",
       "fantasy_positions": [
         "QB"
@@ -2977,7 +2977,7 @@
       "team": "PIT",
       "age": 35,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "K"
       ],
@@ -3945,7 +3945,7 @@
       "team": "PHI",
       "age": 28,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "WR"
       ],
@@ -4253,7 +4253,7 @@
       "team": "ARI",
       "age": 27,
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "fantasy_positions": [
         "TE"
       ],
@@ -4605,7 +4605,7 @@
       "team": "DET",
       "age": 24,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "fantasy_positions": [
         "RB"
       ],
