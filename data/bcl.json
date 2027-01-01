@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T08:19:28.362Z",
+  "fetched_at": "2027-01-01T17:24:51.796Z",
   "current_week": 17,
   "league": {
     "name": "Brass City League",
@@ -7110,7 +7110,7 @@
       "team": "CHI",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "TE"
       ],
@@ -9427,7 +9427,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "WR"
       ],

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T08:19:29.333Z",
+  "fetched_at": "2027-01-01T17:24:52.619Z",
   "current_week": 17,
   "league": {
     "name": "HouseOfWolves Fantasy League",
@@ -3747,7 +3747,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "WR"
       ],

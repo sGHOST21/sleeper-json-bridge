@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T08:19:27.305Z",
+  "fetched_at": "2027-01-01T17:24:50.770Z",
   "current_week": 17,
   "league": {
     "name": "The D-League",
@@ -128,16 +128,16 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1444467411683139584",
+    "last_message_id": "1444771718273986560",
+    "draft_id": "1398261761102098432",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798750377153,
+    "last_message_time": 1798822929499,
     "last_pinned_message_id": null,
-    "draft_id": "1398261761102098432",
     "last_read_id": null,
     "previous_league_id": "1222634114906075136",
     "bracket_id": 1438817135655686100,
@@ -1283,11 +1283,11 @@
       "player_map": null,
       "players": [
         "10213",
+        "11370",
         "11583",
         "11584",
         "11618",
         "11727",
-        "12491",
         "12499",
         "12506",
         "12509",
@@ -2688,11 +2688,11 @@
       "points": 25.9,
       "players": [
         "10213",
+        "11370",
         "11583",
         "11584",
         "11618",
         "11727",
-        "12491",
         "12499",
         "12506",
         "12509",
@@ -2763,11 +2763,11 @@
         "9229": 0,
         "9997": 19.4,
         "10213": 0,
+        "11370": 0,
         "11583": 0,
         "11584": 0,
         "11618": 0,
         "11727": 0,
-        "12491": 0,
         "12499": 0,
         "12506": 0,
         "12509": 0,
@@ -4603,6 +4603,31 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798822929468,
+      "settings": null,
+      "leg": 17,
+      "draft_picks": [],
+      "creator": "728665102038966272",
+      "transaction_id": "1444771718148153344",
+      "adds": {
+        "11370": 9
+      },
+      "drops": {
+        "12491": 9
+      },
+      "consenter_ids": [
+        9
+      ],
+      "roster_ids": [
+        9
+      ],
+      "status_updated": 1798822929468,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798750377128,
       "settings": null,
       "leg": 17,
@@ -4610,12 +4635,12 @@
       "creator": "703353523932336128",
       "transaction_id": "1444467411574099968",
       "adds": null,
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "12543": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -4635,12 +4660,12 @@
       "adds": {
         "6214": 8
       },
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "13379": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -5112,6 +5137,28 @@
       "rotowire_id": 16797,
       "sportradar_id": "a1ae8db0-eb91-11ed-a4cb-cd397e2b413c",
       "fantasy_data_id": 24625
+    },
+    "11370": {
+      "player_id": "11370",
+      "full_name": "Chris Brooks",
+      "position": "RB",
+      "team": "GB",
+      "age": 26,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "height": "73",
+      "weight": "219",
+      "years_exp": 3,
+      "college": "BYU",
+      "birth_date": "2000-01-11",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 16741,
+      "sportradar_id": "35a0d440-f017-11ed-bedb-53f19b227cc3",
+      "fantasy_data_id": 23192
     },
     "11435": {
       "player_id": "11435",
@@ -8092,7 +8139,7 @@
       "team": "CHI",
       "age": 23,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "fantasy_positions": [
         "TE"
       ],
@@ -8993,7 +9040,7 @@
       "player_id": "3161",
       "full_name": "Carson Wentz",
       "position": "QB",
-      "team": "MIN",
+      "team": null,
       "age": 34,
       "status": "Active",
       "injury_status": null,
@@ -10804,7 +10851,7 @@
       "team": "DAL",
       "age": 27,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "fantasy_positions": [
         "WR"
       ],
