@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T23:37:36.252Z",
+  "fetched_at": "2027-01-02T06:15:24.627Z",
   "current_week": 17,
   "league": {
     "name": "The D-League",
@@ -67,10 +67,11 @@
     "avatar": "31647870b5248d13691a1b97ccb9b0a0",
     "company_id": null,
     "league_id": "1384998212942692352",
-    "shard": 169,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "last_message_id": "1444889836220596224",
+    "shard": 169,
     "scoring_settings": {
       "sack": 1,
       "fgm_40_49": 4,
@@ -128,22 +129,17 @@
       "st_ff": 1,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1444870615428259840",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
-    "draft_id": "1398261761102098432",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798846508417,
+    "last_message_time": 1798851091011,
     "last_pinned_message_id": null,
+    "draft_id": "1398261761102098432",
     "last_read_id": null,
     "previous_league_id": "1222634114906075136",
-    "bracket_id": 1438817135655686100,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438817135659880400,
     "roster_positions": [
       "QB",
       "RB",
@@ -169,6 +165,10 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438817135655686100,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438817135659880400,
     "loser_bracket_overrides_id": null,
     "total_rosters": 14
   },
@@ -884,6 +884,7 @@
         "11638",
         "11834",
         "12185",
+        "12467",
         "12492",
         "12507",
         "12526",
@@ -928,7 +929,7 @@
         "11562",
         "12507",
         "0",
-        "7525",
+        "13301",
         "11632",
         "7694",
         "12492",
@@ -2230,6 +2231,7 @@
         "11638",
         "11834",
         "12185",
+        "12467",
         "12492",
         "12507",
         "12526",
@@ -2256,7 +2258,7 @@
         "11562",
         "12507",
         "0",
-        "7525",
+        "13301",
         "11632",
         "7694",
         "12492",
@@ -2300,6 +2302,7 @@
         "11638": 0,
         "11834": 0,
         "12185": 0,
+        "12467": 0,
         "12492": 0,
         "12507": 0,
         "12526": 0,
@@ -4603,6 +4606,29 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798851090987,
+      "settings": null,
+      "leg": 17,
+      "draft_picks": [],
+      "creator": "703353523932336128",
+      "transaction_id": "1444889836119937024",
+      "adds": {
+        "12467": 4
+      },
+      "drops": null,
+      "consenter_ids": [
+        4
+      ],
+      "roster_ids": [
+        4
+      ],
+      "status_updated": 1798851090987,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798846508390,
       "settings": null,
       "leg": 17,
@@ -6417,6 +6443,28 @@
       "rotowire_id": 18268,
       "sportradar_id": "2d7fa2f0-07d6-11ef-b188-b11373ae105b",
       "fantasy_data_id": 25403
+    },
+    "12467": {
+      "player_id": "12467",
+      "full_name": "Jordan James",
+      "position": "RB",
+      "team": "SF",
+      "age": 22,
+      "status": "Active",
+      "injury_status": null,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "height": "69",
+      "weight": "208",
+      "years_exp": 1,
+      "college": "Oregon",
+      "birth_date": "2004-03-29",
+      "espn_id": null,
+      "yahoo_id": null,
+      "rotowire_id": 18485,
+      "sportradar_id": "c16040c3-7534-4eeb-956c-8ed3be9972ec",
+      "fantasy_data_id": 25903
     },
     "12469": {
       "player_id": "12469",
